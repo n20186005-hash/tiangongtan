@@ -82,12 +82,12 @@
     "hours": "依場館及當期放映公告",
     "fee": "",
     "address": "新竹市東區中正路65號",
-    "latitude": 24.800269977968718,
-    "longitude": 120.97178507604835,
+    "latitude": 24.804924,
+    "longitude": 120.96961,
     "image": "/images/nearby/image-museum.webp",
     "imageSource": "https://hsinchuemap.tw/XmlImages/景點/005_影像博物館/01.jpg",
     "source": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376580000a_000005",
-    "official": ""
+    "official": "https://www.tad.gov.tw/m1.aspx?id=10870&sNo=0001109"
   },
   {
     "slug": "hsinchu-art-museum",
@@ -100,12 +100,12 @@
     "hours": "09:00–17:00，週一及民俗節日休館",
     "fee": "免費",
     "address": "新竹市東區中央路116號",
-    "latitude": 24.814075877959464,
-    "longitude": 120.9641509760486,
+    "latitude": 24.8063443,
+    "longitude": 120.9700838,
     "image": "/images/nearby/hsinchu-art-museum.webp",
     "imageSource": "https://hsinchuemap.tw/XmlImages/景點/010_新竹市美術館/01.jpg",
     "source": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376580000a_000010",
-    "official": ""
+    "official": "https://www.taiwan66.com.tw/panoramas/detail/466"
   },
   {
     "slug": "prefectural-library",
@@ -280,8 +280,8 @@
     "hours": "全天開放",
     "fee": "免費",
     "address": "新竹市東區林森路經東門城至世界街口",
-    "latitude": 24.804876000000004,
-    "longitude": 120.95426950781247,
+    "latitude": null,
+    "longitude": null,
     "image": "/images/nearby/city-moat.webp",
     "imageSource": "https://hsinchuemap.tw/XmlImages/景點/012_護城河/01.jpg",
     "source": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376580000a_000042",

@@ -1,6 +1,7 @@
 ---
 export const prerender = true;
 
+import attractionDetails from '@/data/nearby-details.json';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import JsonLd from '@/components/JsonLd.astro';
 import SectionHeading from '@/components/SectionHeading.astro';
@@ -13,6 +14,7 @@ export function getStaticPaths() {
 }
 
 const { place } = Astro.props;
+const details = attractionDetails[place.slug as keyof typeof attractionDetails];
 const path = nearbyUrl(place.slug);
 const map = nearbyMap(place);
 const onOldTownWalk = oldTownWalkSlugs.some((slug) => slug === place.slug);
@@ -27,6 +29,7 @@ const faq = [
   { question: '什麼時候開放？', answer: place.hours },
   { question: place.fee ? '參觀需要買票嗎？' : '在哪裡查門票及入場資訊？',
     answer: place.fee || '可從下方景點資料連結查詢，或查看入口公告。' },
+  details.faq,
   { question: '可以和哪些景點排在一起？',
     answer: `同一區可接${related.map((item) => item.name).join('、')}，依開放時段調整順序。` }
 ];
@@ -59,11 +62,48 @@ const faq = [
         <h1>{place.name}</h1>
         <p>{place.description}</p>
         <p>{place.hours}</p>
-        <div class="button-row"><a class="btn primary" href={map}>位置與即時評分</a></div>
+        <div class="button-row"><a class="btn primary" href={map}>在 Google 地圖查看{place.name}</a></div>
       </div>
       <figure class="round-image attraction-photo">
         <img src={place.image} alt={place.name} width="1000" height="680" fetchpriority="high" decoding="async" />
       </figure>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container">
+      <article class="card">
+        <h2>關於{place.name}</h2>
+        <p><strong>管理或主管單位</strong>　{place.manager}</p>
+        <p>{details.history}</p>
+        <p><a href={place.official || place.source}>查看場館或主管機關資料</a></p>
+      </article>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container grid-2">
+      <article class="card">
+        <h2>建築特色與觀察重點</h2>
+        <p>{details.features}</p>
+      </article>
+      <article class="card">
+        <h2>拍照機位</h2>
+        <p>{details.photo}</p>
+        {details.extraPhoto && (
+          <figure>
+            <img class="detail-photo" src={details.extraPhoto.path} alt={details.extraPhoto.alt}
+              width="900" height="600" loading="lazy" decoding="async" />
+            <figcaption><a href={details.extraPhoto.source}>查看照片來源</a></figcaption>
+          </figure>
+        )}
+      </article>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container">
+      <SectionHeading title="建議遊覽路線" text={`建議停留 ${place.duration}`} />
+      <ol class="walk-steps">
+        {details.walk.map((step) => <li>{step}</li>)}
+      </ol>
     </div>
   </section>
   <section class="section">
@@ -75,13 +115,12 @@ const faq = [
           <dt>開放時間</dt><dd>{place.hours}</dd>
           {place.fee && <><dt>門票</dt><dd>{place.fee}</dd></>}
           <dt>建議停留</dt><dd>{place.duration}</dd>
-          <dt>管理或主管單位</dt><dd>{place.manager}</dd>
         </dl>
       </article>
       <article class="card">
         <h2>交通指南</h2>
         <p>{place.arrival}</p>
-        <p><a class="btn" href={directions}>規劃到入口的路線</a></p>
+        <p><a class="btn" href={directions}>導航至{place.name}</a></p>
         <h2>遊客評價</h2>
         <p>可在 Google 地圖查看{place.name}的最新評分、評論和訪客照片。</p>
         <a class="btn" href={map}>查看 Google 地圖評價</a>
@@ -119,6 +158,22 @@ const faq = [
 
   dd {
     margin: 0 0 0.75rem;
+  }
+
+  .walk-steps {
+    list-style: decimal;
+    padding-inline-start: 1.5rem;
+  }
+
+  .walk-steps li + li {
+    margin-top: 0.5rem;
+  }
+
+  .detail-photo {
+    width: 100%;
+    height: auto;
+    margin-block: 1rem 0.5rem;
+    border-radius: var(--radius-xl);
   }
 
   .attraction-photo img {
