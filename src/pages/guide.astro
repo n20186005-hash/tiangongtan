@@ -6,6 +6,7 @@ import RoutePlans from '@/components/RoutePlans.astro';
 import ServicesGrid from '@/components/ServicesGrid.astro';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import { essentials, foodAreas, nearbyAttractions, rainPlans, walkRoute } from '@/data/site';
+import { oldTownWalkPath } from '@/data/nearby';
 import JsonLd from '@/components/JsonLd.astro';
 import { buildBreadcrumbSchema } from '@/lib/schema';
 ---
@@ -117,7 +118,10 @@ import { buildBreadcrumbSchema } from '@/lib/schema';
     </div>
   </section>
 
-  <div class="container button-row"><a class="btn" href="/nearby/">瀏覽全部周邊景點</a></div>
+  <div class="container button-row">
+    <a class="btn" href="/nearby/">瀏覽全部周邊景點</a>
+    <a class="btn" href={oldTownWalkPath}>天公壇公園到東門市場步行路線</a>
+  </div>
 
   <RoutePlans />
 

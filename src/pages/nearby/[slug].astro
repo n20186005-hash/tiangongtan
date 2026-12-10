@@ -4,7 +4,7 @@ export const prerender = true;
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import JsonLd from '@/components/JsonLd.astro';
 import SectionHeading from '@/components/SectionHeading.astro';
-import { nearbyMap, nearbyPlaces, nearbyUrl } from '@/data/nearby';
+import { nearbyMap, nearbyPlaces, nearbyUrl, oldTownWalkPath, oldTownWalkSlugs } from '@/data/nearby';
 import { buildBreadcrumbSchema } from '@/lib/schema';
 import { absoluteAsset, absoluteUrl } from '@/lib/urls';
 
@@ -15,6 +15,7 @@ export function getStaticPaths() {
 const { place } = Astro.props;
 const path = nearbyUrl(place.slug);
 const map = nearbyMap(place);
+const onOldTownWalk = oldTownWalkSlugs.some((slug) => slug === place.slug);
 const directions = `https://www.google.com/maps/dir/?${new URLSearchParams({
   api: '1',
   destination: `${place.name} ${place.address}`
@@ -45,7 +46,9 @@ const faq = [
       url: absoluteUrl(path, Astro.site),
       image: absoluteAsset(place.image, Astro.site),
       address: place.address,
-      geo: { '@type': 'GeoCoordinates', latitude: place.latitude, longitude: place.longitude },
+      ...(place.latitude != null && place.longitude != null && {
+        geo: { '@type': 'GeoCoordinates', latitude: place.latitude, longitude: place.longitude }
+      }),
       hasMap: map
     }} />
   </Fragment>
@@ -101,8 +104,11 @@ const faq = [
           <article class="card"><h3><a href={nearbyUrl(item.slug)}>{item.name}</a></h3><p>{item.description}</p></article>
         ))}
       </div>
-      <div class="button-row"><a class="btn" href="/nearby/">看全部周邊景點</a></div>
-      <p>資料與照片：<a href={place.source}>交通部觀光署景點資料</a>、<a href={place.imageSource}>景點照片原圖</a>{place.official && <>、<a href={place.official}>場館或主管機關資訊</a></>}</p>
+      <div class="button-row">
+        {onOldTownWalk && <a class="btn" href={oldTownWalkPath}>接續舊城步行路線</a>}
+        <a class="btn" href="/nearby/">看全部周邊景點</a>
+      </div>
+      <p>資料與照片：<a href={place.source}>景點資料</a>、<a href={place.imageSource}>景點照片原圖</a>{place.official && <>、<a href={place.official}>場館或主管機關資訊</a></>}</p>
     </div>
   </section>
 </BaseLayout>

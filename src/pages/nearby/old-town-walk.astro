@@ -1,0 +1,66 @@
+---
+export const prerender = true;
+
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import JsonLd from '@/components/JsonLd.astro';
+import SectionHeading from '@/components/SectionHeading.astro';
+import { nearbyPlaces, nearbyUrl, oldTownWalkPath, oldTownWalkSlugs } from '@/data/nearby';
+import { siteInfo } from '@/data/site';
+import { buildBreadcrumbSchema } from '@/lib/schema';
+
+const title = '從天公壇公園走到東門市場';
+const description = '從天公壇公園出發，沿客雅溪綠廊到西雅公園，再走北門大街與東門市場。附入口、休息點、步行地圖及市場安排。';
+const stageNotes: Record<(typeof oldTownWalkSlugs)[number], string> = {
+  'keya-creek-greenway': '由廟埕走到溪旁，沿公共步道朝西雅公園方向前進。遇到步道封閉就回中山路，循人行動線前往公園。',
+  'xiya-park': '在園內找樹蔭和座椅歇腳。想繼續進舊城，就回到中山路，往城隍廟方向走；過經國路請走有號誌的路口。',
+  'beimen-old-street': '到城隍廟一帶後轉入北門街。想多看老店屋與宗祠，可往長和宮方向多走一段，再回中央路向東。',
+  'dongmen-market': '沿中央路走向大同路，從大同路 86 號入市場。白天逛傳統攤位，傍晚可把用餐留在這一站。'
+};
+const stops = oldTownWalkSlugs.map((slug) => ({
+  place: nearbyPlaces.find((place) => place.slug === slug)!,
+  note: stageNotes[slug]
+}));
+const photo = stops[0].place;
+const map = `https://www.google.com/maps/dir/?${new URLSearchParams({
+  api: '1',
+  origin: `天公壇公園 ${siteInfo.address}`,
+  destination: '東門市場 新竹市東區大同路86號',
+  waypoints: '西雅公園 新竹市經國路三段|新竹都城隍廟 新竹市中山路75號|北門街 新竹市北區',
+  travelmode: 'walking'
+})}`;
+---
+<BaseLayout title={`${title}｜新竹舊城步行路線`} description={description} image={photo.image} imageAlt={photo.name}>
+  <JsonLd slot="jsonld" data={buildBreadcrumbSchema([
+    { name: '天公壇公園', url: '/' },
+    { name: '周邊景點', url: '/nearby/' },
+    { name: '舊城步行路線', url: oldTownWalkPath }
+  ], Astro.site)} />
+  <section class="page-hero">
+    <div class="container">
+      <h1>{title}</h1>
+      <p>{description}</p>
+      <div class="button-row">
+        <a class="btn primary" href={map}>在 Google 地圖規劃步行</a>
+      </div>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container">
+      <SectionHeading title="從溪畔走進舊城" />
+      <p>起點在天公壇公園廟埕（{siteInfo.address}）。短程可走到西雅公園折返；全程含停留與用餐可預留半天。地圖串接主要路口，溪畔一段請依現場步道指示走。</p>
+      <ol class="timeline">
+        {stops.map(({ place, note }, index) => (
+          <li class="route-item">
+            <span class="route-number" aria-hidden="true">{index + 1}</span>
+            <div>
+              <h3><a href={nearbyUrl(place.slug)}>{place.name}</a></h3>
+              <p>{note}</p>
+            </div>
+          </li>
+        ))}
+      </ol>
+      <p>終點在東門市場。飯後可到<a href={nearbyUrl('east-gate')}>迎曦門</a>看城門，或步行到<a href={nearbyUrl('hsinchu-railway-station')}>新竹車站</a>搭車。</p>
+      <div class="button-row"><a class="btn" href="/nearby/">瀏覽全部周邊景點</a></div>
+    </div>
+  </section>
+</BaseLayout>
