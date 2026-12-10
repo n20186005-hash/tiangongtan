@@ -22,7 +22,14 @@ const directions = `https://www.google.com/maps/dir/?${new URLSearchParams({
   api: '1',
   destination: `${place.name} ${place.address}`
 })}`;
-const related = nearbyPlaces.filter((item) => item.area === place.area && item.slug !== place.slug).slice(0, 3);
+const related = details.related.flatMap((slug) => nearbyPlaces.filter((item) => item.slug === slug));
+const stayAreas: Record<string, string> = {
+  舊城步行: '舊城步行行程可住在新竹車站前站或城隍廟周邊。搭臺鐵選前站，想晚上逛市場可選舊城。',
+  城東展館與綠地: '打算連逛麗池、館舍與動物園，可找新竹車站或公園路周邊住宿，將有入場時段的景點排在早上。',
+  山湖散步: '想清早走山湖步道，可找明湖路或新竹市區住宿。若搭臺鐵抵達，先住車站周邊並另排到步道入口的接駁。',
+  香山與南寮海岸: '若行程以看港和騎車為主，可從南寮附近找住宿；同時想逛市區，住新竹車站周邊再分日往海岸較方便。'
+};
+const stay = stayAreas[place.area];
 const faq = [
   { question: `${place.name}怎麼去？`, answer: place.arrival },
   { question: '大約要留多少時間？', answer: `建議停留 ${place.duration}。` },
@@ -30,6 +37,7 @@ const faq = [
   { question: place.fee ? '參觀需要買票嗎？' : '在哪裡查門票及入場資訊？',
     answer: place.fee || '可從下方景點資料連結查詢，或查看入口公告。' },
   details.faq,
+  details.extraFaq,
   { question: '可以和哪些景點排在一起？',
     answer: `同一區可接${related.map((item) => item.name).join('、')}，依開放時段調整順序。` }
 ];
@@ -60,9 +68,12 @@ const faq = [
       <div>
         <a class="eyebrow" href="/nearby/">周邊景點</a>
         <h1>{place.name}</h1>
-        <p>{place.description}</p>
+        <p>{details.tagline}</p>
         <p>{place.hours}</p>
-        <div class="button-row"><a class="btn primary" href={map}>在 Google 地圖查看{place.name}</a></div>
+        <div class="button-row">
+          <a class="btn primary" href={map}>在 Google 地圖查看{place.name}</a>
+          <a class="btn" href="#reviews">評分與評論</a>
+        </div>
       </div>
       <figure class="round-image attraction-photo">
         <img src={place.image} alt={place.name} width="1000" height="680" fetchpriority="high" decoding="async" />
@@ -70,7 +81,15 @@ const faq = [
     </div>
   </section>
   <section class="section">
-    <div class="container">
+    <div class="container grid-2">
+      <article class="card">
+        <h2>探索{place.name}</h2>
+        <p>{place.description}</p>
+        <h3>遊覽建議</h3>
+        <p>{details.tip}</p>
+        <h3>景點特色</h3>
+        <p>{details.highlights}</p>
+      </article>
       <article class="card">
         <h2>關於{place.name}</h2>
         <p><strong>管理或主管單位</strong>　{place.manager}</p>
@@ -82,9 +101,51 @@ const faq = [
   <section class="section">
     <div class="container grid-2">
       <article class="card">
-        <h2>建築特色與觀察重點</h2>
-        <p>{details.features}</p>
+        <h2>基本資訊</h2>
+        <table class="fact-table" aria-label={`${place.name}基本資訊`}>
+          <tbody>
+            <tr><th scope="row">景點名稱</th><td>{place.name}</td></tr>
+            <tr><th scope="row">遊覽區域</th><td>臺灣新竹市・{place.area}</td></tr>
+            <tr><th scope="row">地址或入口</th><td>{place.address}</td></tr>
+            <tr><th scope="row">管理或主管單位</th><td>{place.manager}</td></tr>
+            <tr><th scope="row">開放時間</th><td>{place.hours}</td></tr>
+            <tr><th scope="row">門票與費用</th><td>{place.fee}</td></tr>
+            <tr><th scope="row">建議停留</th><td>{place.duration}</td></tr>
+          </tbody>
+        </table>
       </article>
+      <article class="card">
+        <h2>開放時間</h2>
+        <p>{place.hours}</p>
+        <h2>門票與費用</h2>
+        <p>{place.fee}。<a href={place.official || place.source}>查看開放及入場資訊</a></p>
+        <h2>交通方式</h2>
+        <p>{place.arrival}</p>
+        <p><a href={directions}>從目前位置規劃前往{place.name}</a></p>
+      </article>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container grid-2">
+      <article class="card">
+        <h2>發現{place.name}的魅力</h2>
+        <h3>建築、地景與地方生活</h3>
+        <p>{details.features}</p>
+        <p>{details.faq.answer}</p>
+      </article>
+      <article class="card">
+        <h2>建議遊覽路線</h2>
+        <p>建議停留 {place.duration}。</p>
+        <ol class="walk-steps">
+          {details.walk.map((step) => <li>{step}</li>)}
+        </ol>
+        <h2>遊覽須知</h2>
+        <p>{details.notice}</p>
+      </article>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container grid-2">
       <article class="card">
         <h2>拍照機位</h2>
         <p>{details.photo}</p>
@@ -96,34 +157,25 @@ const faq = [
           </figure>
         )}
       </article>
+      <article class="card">
+        <h2>住宿建議</h2>
+        <p>{stay}</p>
+        <h2 id="reviews">遊客評價</h2>
+        <p>可在 Google 地圖查看{place.name}的即時評分、評論和訪客照片。</p>
+        <a class="btn" href={map}>查看{place.name}的評分與評論</a>
+      </article>
     </div>
   </section>
   <section class="section">
     <div class="container">
-      <SectionHeading title="建議遊覽路線" text={`建議停留 ${place.duration}`} />
-      <ol class="walk-steps">
-        {details.walk.map((step) => <li>{step}</li>)}
-      </ol>
-    </div>
-  </section>
-  <section class="section">
-    <div class="container grid-2">
       <article class="card">
-        <h2>基本資訊</h2>
-        <dl>
-          <dt>地址或入口</dt><dd>{place.address}</dd>
-          <dt>開放時間</dt><dd>{place.hours}</dd>
-          {place.fee && <><dt>門票</dt><dd>{place.fee}</dd></>}
-          <dt>建議停留</dt><dd>{place.duration}</dd>
-        </dl>
-      </article>
-      <article class="card">
-        <h2>交通指南</h2>
+        <h2>交通指南與地圖</h2>
+        <p>{place.address}</p>
         <p>{place.arrival}</p>
-        <p><a class="btn" href={directions}>導航至{place.name}</a></p>
-        <h2>遊客評價</h2>
-        <p>可在 Google 地圖查看{place.name}的最新評分、評論和訪客照片。</p>
-        <a class="btn" href={map}>查看 Google 地圖評價</a>
+        <div class="button-row">
+          <a class="btn primary" href={directions}>導航至{place.name}</a>
+          <a class="btn" href={map}>查看{place.name}地圖</a>
+        </div>
       </article>
     </div>
   </section>
@@ -137,7 +189,7 @@ const faq = [
   </section>
   <section class="section">
     <div class="container">
-      <SectionHeading title={`${place.area}順遊`} />
+      <SectionHeading title="更多周邊專頁" text={`從${place.name}接著走，可把這三站排入行程。`} />
       <div class="grid-3">
         {related.map((item) => (
           <article class="card"><h3><a href={nearbyUrl(item.slug)}>{item.name}</a></h3><p>{item.description}</p></article>
@@ -152,12 +204,26 @@ const faq = [
   </section>
 </BaseLayout>
 <style>
-  dt {
-    font-weight: 700;
+  .fact-table {
+    width: 100%;
+    border-collapse: collapse;
   }
 
-  dd {
-    margin: 0 0 0.75rem;
+  .fact-table th,
+  .fact-table td {
+    padding: 0.65rem 0.5rem;
+    border-bottom: 1px solid currentColor;
+    text-align: start;
+    vertical-align: top;
+    overflow-wrap: anywhere;
+  }
+
+  .fact-table th {
+    width: 38%;
+  }
+
+  #reviews {
+    scroll-margin-top: 6rem;
   }
 
   .walk-steps {
