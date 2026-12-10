@@ -1,0 +1,128 @@
+---
+export const prerender = true;
+
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import JsonLd from '@/components/JsonLd.astro';
+import SectionHeading from '@/components/SectionHeading.astro';
+import { nearbyMap, nearbyPlaces, nearbyUrl } from '@/data/nearby';
+import { buildBreadcrumbSchema } from '@/lib/schema';
+import { absoluteAsset, absoluteUrl } from '@/lib/urls';
+
+export function getStaticPaths() {
+  return nearbyPlaces.map((place) => ({ params: { slug: place.slug }, props: { place } }));
+}
+
+const { place } = Astro.props;
+const path = nearbyUrl(place.slug);
+const map = nearbyMap(place);
+const directions = `https://www.google.com/maps/dir/?${new URLSearchParams({
+  api: '1',
+  destination: `${place.name} ${place.address}`
+})}`;
+const related = nearbyPlaces.filter((item) => item.area === place.area && item.slug !== place.slug).slice(0, 3);
+const faq = [
+  { question: `${place.name}怎麼去？`, answer: place.arrival },
+  { question: '大約要留多少時間？', answer: `建議停留 ${place.duration}。` },
+  { question: '什麼時候開放？', answer: place.hours },
+  { question: place.fee ? '參觀需要買票嗎？' : '在哪裡查門票及入場資訊？',
+    answer: place.fee || '可從下方景點資料連結查詢，或查看入口公告。' },
+  { question: '可以和哪些景點排在一起？',
+    answer: `同一區可接${related.map((item) => item.name).join('、')}，依開放時段調整順序。` }
+];
+---
+<BaseLayout title={`${place.name}｜開放時間、交通與順遊`} description={place.description} image={place.image} imageAlt={place.name}>
+  <Fragment slot="jsonld">
+    <JsonLd data={buildBreadcrumbSchema([
+      { name: '天公壇公園', url: '/' },
+      { name: '周邊景點', url: '/nearby/' },
+      { name: place.name, url: path }
+    ], Astro.site)} />
+    <JsonLd data={{
+      '@context': 'https://schema.org',
+      '@type': 'TouristAttraction',
+      name: place.name,
+      description: place.description,
+      url: absoluteUrl(path, Astro.site),
+      image: absoluteAsset(place.image, Astro.site),
+      address: place.address,
+      geo: { '@type': 'GeoCoordinates', latitude: place.latitude, longitude: place.longitude },
+      hasMap: map
+    }} />
+  </Fragment>
+  <section class="page-hero">
+    <div class="container split-panel">
+      <div>
+        <a class="eyebrow" href="/nearby/">周邊景點</a>
+        <h1>{place.name}</h1>
+        <p>{place.description}</p>
+        <p>{place.hours}</p>
+        <div class="button-row"><a class="btn primary" href={map}>位置與即時評分</a></div>
+      </div>
+      <figure class="round-image attraction-photo">
+        <img src={place.image} alt={place.name} width="1000" height="680" fetchpriority="high" decoding="async" />
+      </figure>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container grid-2">
+      <article class="card">
+        <h2>基本資訊</h2>
+        <dl>
+          <dt>地址或入口</dt><dd>{place.address}</dd>
+          <dt>開放時間</dt><dd>{place.hours}</dd>
+          {place.fee && <><dt>門票</dt><dd>{place.fee}</dd></>}
+          <dt>建議停留</dt><dd>{place.duration}</dd>
+          <dt>管理或主管單位</dt><dd>{place.manager}</dd>
+        </dl>
+      </article>
+      <article class="card">
+        <h2>交通指南</h2>
+        <p>{place.arrival}</p>
+        <p><a class="btn" href={directions}>規劃到入口的路線</a></p>
+        <h2>遊客評價</h2>
+        <p>可在 Google 地圖查看{place.name}的最新評分、評論和訪客照片。</p>
+        <a class="btn" href={map}>查看 Google 地圖評價</a>
+      </article>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container">
+      <SectionHeading title="常見問題" />
+      <div class="faq-list">
+        {faq.map((item) => <details><summary>{item.question}</summary><p>{item.answer}</p></details>)}
+      </div>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container">
+      <SectionHeading title={`${place.area}順遊`} />
+      <div class="grid-3">
+        {related.map((item) => (
+          <article class="card"><h3><a href={nearbyUrl(item.slug)}>{item.name}</a></h3><p>{item.description}</p></article>
+        ))}
+      </div>
+      <div class="button-row"><a class="btn" href="/nearby/">看全部周邊景點</a></div>
+      <p>資料與照片：<a href={place.source}>交通部觀光署景點資料</a>、<a href={place.imageSource}>景點照片原圖</a>{place.official && <>、<a href={place.official}>場館或主管機關資訊</a></>}</p>
+    </div>
+  </section>
+</BaseLayout>
+<style>
+  dt {
+    font-weight: 700;
+  }
+
+  dd {
+    margin: 0 0 0.75rem;
+  }
+
+  .attraction-photo img {
+    aspect-ratio: 3 / 2;
+  }
+
+  @media (max-width: 620px) {
+    .attraction-photo,
+    .attraction-photo img {
+      min-height: 0;
+    }
+  }
+</style>
