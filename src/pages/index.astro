@@ -14,8 +14,10 @@ import ServicesGrid from '@/components/ServicesGrid.astro';
 import SourcesSection from '@/components/SourcesSection.astro';
 import WeatherWidget from '@/components/WeatherWidget.astro';
 import BaseLayout from '@/layouts/BaseLayout.astro';
+import { nearbyUrl, oldTownWalkPath } from '@/data/nearby';
 import { essentials, highlights, nearbyAttractions, siteInfo, siteNotice } from '@/data/site';
 import { buildBreadcrumbSchema, buildFaqSchema, buildPlaceSchema } from '@/lib/schema';
+const nearbyHighlights = ['chenghuang-temple', 'beimen-old-street', 'xiya-park'];
 ---
 <BaseLayout
   title="天公壇公園｜新竹九龍柱夜景、交通停車與遊園攻略"
@@ -157,15 +159,18 @@ import { buildBreadcrumbSchema, buildFaqSchema, buildPlaceSchema } from '@/lib/s
         text="公園最大的優勢是靠近新竹市區，可把廟宇、老街、小吃與溪畔綠地一次串起來。"
       />
       <div class="grid-3">
-        {nearbyAttractions.slice(0, 3).map((item) => (
+        {nearbyAttractions.slice(0, 3).map((item, index) => (
           <article class="card">
-            <h3>{item.name}</h3>
+            <h3><a href={nearbyUrl(nearbyHighlights[index])}>{item.name}</a></h3>
             <p>{item.text}</p>
+            {index === 2 && <p><a href={nearbyUrl('keya-creek-greenway')}>查看客雅溪綠廊步行入口</a></p>}
           </article>
         ))}
       </div>
       <div class="button-row">
         <a class="btn" href="/guide/">看完整遊園指南</a>
+        <a class="btn" href="/nearby/">瀏覽全部周邊景點</a>
+        <a class="btn" href={oldTownWalkPath}>天公壇公園到東門市場步行路線</a>
       </div>
     </div>
   </section>

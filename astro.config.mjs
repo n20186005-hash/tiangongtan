@@ -10,9 +10,7 @@ export default defineConfig({
   site: site || undefined,
   output: 'server',
   adapter: cloudflare({
-    platformProxy: {
-      enabled: true
-    }
+    prerenderEnvironment: 'node'
   }),
   integrations: site ? [sitemap()] : [],
   vite: {

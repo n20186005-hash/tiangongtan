@@ -265,7 +265,7 @@ export const walkRoute = [
 export const rainPlans = [
   {
     title: '新竹市眷村博物館',
-    text: '室內展場認識新竹眷村文化，雨天可長時間停留，距離市區不遠，適合排在上午或午後時段。'
+    text: '館舍整修期間，雨天可改看新竹市美術館的展覽。'
   },
   {
     title: '城隍廟與北門大街騎樓',
@@ -313,7 +313,7 @@ export const nearbyAttractions = [
   },
   {
     name: '新竹市眷村博物館',
-    text: '認識新竹眷村文化的室內景點，天候不佳時可作為備案。'
+    text: '館內典藏眷村生活文物。整修期間可改訪黑蝙蝠中隊文物陳列館。'
   },
   {
     name: '十七公里海岸與南寮漁港',

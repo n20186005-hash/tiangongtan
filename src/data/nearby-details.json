@@ -1,0 +1,1142 @@
+{
+  "chenghuang-temple": {
+    "history": "1748 年興建的城隍廟由地方官倡議，清代府治設於新竹時，城隍信仰的地位也隨之提升。",
+    "features": "先辨認廟額、石柱和層疊屋脊，再看廟口的攤棚如何沿廟埕排開。",
+    "walk": [
+      "中山路街側找廟額",
+      "循開放動線參拜並看石雕",
+      "回廟埕外圍逛小吃攤"
+    ],
+    "photo": "從廟埕外緣斜拍屋脊，可一併交代廟口與攤棚的關係。",
+    "faq": {
+      "question": "想看建築還是先吃小吃？",
+      "answer": "白天先看建築，逛攤時間另留；拜拜時把排隊與購餐動線分開。"
+    },
+    "extraPhoto": {
+      "path": "/images/nearby/chenghuang-temple-detail.webp",
+      "source": "https://hsinchuemap.tw/XmlImages/景點/019_新竹都城隍廟/03.jpg",
+      "alt": "新竹都城隍廟"
+    },
+    "tip": "想看雕刻先在廟口停一段，再決定要進正殿或沿廟埕買小吃。",
+    "notice": "香案前及廟門的排隊動線要保持通暢。",
+    "extraFaq": {
+      "question": "廟口人多時從哪邊看屋脊？",
+      "answer": "先退到廟埕外側看全貌，再選人流較少的一側看雕刻。"
+    },
+    "related": [
+      "beimen-old-street",
+      "changhe-temple",
+      "dongmen-market"
+    ],
+    "tagline": "在竹塹老廟看屋脊，順走廟埕小吃",
+    "highlights": "清代城隍信仰、寺廟石雕與街市"
+  },
+  "martial-arts-hall": {
+    "history": "館舍原屬新竹少年刑務所的習武空間，保存了近代監所建築中較少見的武道場。",
+    "features": "從庭院看木構屋頂與柱距，入內時再留意廊道、門檻和地坪高差。",
+    "walk": [
+      "廣州街20巷找院門",
+      "在庭院看主館外觀",
+      "依館方動線入內參觀"
+    ],
+    "photo": "從庭院斜角收進屋簷和走廊，雨天可拍屋簷下的木構層次。",
+    "faq": {
+      "question": "參觀室內要注意什麼？",
+      "answer": "先看入口的展覽與入場指示，木地板和門檻處放慢腳步。"
+    },
+    "extraPhoto": {
+      "path": "/images/nearby/martial-arts-hall-detail.webp",
+      "source": "https://hsinchuemap.tw/XmlImages/景點/006_新竹少年刑務所演武場/03.jpg",
+      "alt": "新竹少年刑務所演武場"
+    },
+    "tip": "把看建築與觀展分開安排，庭院適合先停幾分鐘辨認舊演武場的位置。",
+    "notice": "走到木廊及門檻時留意高差；室內依當期展場規則。",
+    "extraFaq": {
+      "question": "廣州街沿線哪裡轉入？",
+      "answer": "以廣州街20巷及門牌18、20號為目標，進巷後找庭院入口。"
+    },
+    "related": [
+      "living-arts-center",
+      "nanda-police-dormitories",
+      "chenghuang-temple"
+    ],
+    "tagline": "在木構庭院讀一座舊演武場",
+    "highlights": "木廊、庭院與監所建築"
+  },
+  "living-arts-center": {
+    "history": "這裡保存新竹舊公會堂的建築群，修復後延續公共藝文及社會教育用途。",
+    "features": "比較和式與洋式館舍的窗格、屋頂和入口，從院子感受各棟之間的尺度。",
+    "walk": [
+      "武昌街進館",
+      "沿院落找不同館舍",
+      "依當期展覽選室內停留點"
+    ],
+    "photo": "從庭院邊緣斜拍，讓交錯的屋簷和門窗成為前後景。",
+    "faq": {
+      "question": "沒有排展覽也值得去嗎？",
+      "answer": "可以。先看館舍間的庭院，再挑當天開放的展間。"
+    },
+    "extraPhoto": {
+      "path": "/images/nearby/living-arts-center-detail.webp",
+      "source": "https://hsinchuemap.tw/XmlImages/景點/001_國立新竹生活美學館/03.jpg",
+      "alt": "國立新竹生活美學館"
+    },
+    "tip": "邊走邊比較公會堂建築群的和式與洋式設計，想逛展覽再預留室內時間。",
+    "notice": "展間與活動空間按當日開放範圍通行。",
+    "extraFaq": {
+      "question": "跟城隍廟怎麼排？",
+      "answer": "先在城隍廟周邊用餐，再往武昌街看公會堂院落。"
+    },
+    "related": [
+      "chenghuang-temple",
+      "hsinchu-art-museum",
+      "image-museum"
+    ],
+    "tagline": "從舊新竹公會堂看和洋建築",
+    "highlights": "公會堂院落、修復館舍與展覽"
+  },
+  "nanda-police-dormitories": {
+    "history": "南大路留下的警察宿舍是新竹市登錄歷史建築，老宿舍的生活尺度仍可從院落看出。",
+    "features": "看低矮院牆、木構外廊及門窗，並對照不同門牌與道路的關係。",
+    "walk": [
+      "從南大路辨認開放館舍",
+      "用人行穿越線過街看另一側",
+      "回到原路或往車站"
+    ],
+    "photo": "站在公共人行空間取院牆與屋簷的斜角，避免踏入未開放地段。",
+    "faq": {
+      "question": "宿舍都在路的同一邊嗎？",
+      "answer": "館舍分布在南大路兩側；先確認展間所在門牌，再走有標線的路口。"
+    },
+    "extraPhoto": null,
+    "tip": "先確認當期展覽在哪個門牌，避免到了另一側才折返。",
+    "notice": "宿舍分布於道路兩側，換館時走行人穿越線。",
+    "extraFaq": {
+      "question": "要怎麼分辨兩側館舍？",
+      "answer": "先以門牌145、147、162、166號辨認館舍，再看門前展覽告示。"
+    },
+    "related": [
+      "hsinchu-railway-station",
+      "martial-arts-hall",
+      "zhulian-temple"
+    ],
+    "tagline": "在南大路兩側看木造宿舍",
+    "highlights": "院牆、宿舍木廊與當期展覽"
+  },
+  "image-museum": {
+    "history": "影像博物館沿用舊有樂館，戲院建築至今仍能看出新竹市中心的公共娛樂歷史。",
+    "features": "站在中正路辨認戲院入口和門面，進館再感受由街道轉入放映空間的變化。",
+    "walk": [
+      "沿中正路看舊戲院門面",
+      "查看當日放映公告",
+      "結束後往護城河步行"
+    ],
+    "photo": "從中正路公共人行道斜拍門廊與招牌，觀看放映時遵守場內拍攝規則。",
+    "faq": {
+      "question": "可以到現場才決定看電影嗎？",
+      "answer": "先留意放映與購票公告，指定影片或熱門場次適合提前安排。"
+    },
+    "extraPhoto": null,
+    "tip": "行程有觀影時，先定放映場次，再把護城河散步排在前後。",
+    "notice": "進放映空間前查當期入場與攝影規則。",
+    "extraFaq": {
+      "question": "放映前只有二十分鐘適合去哪？",
+      "answer": "看完中正路上的舊戲院門面，可往迎曦門附近短走一段。"
+    },
+    "related": [
+      "east-gate",
+      "city-moat",
+      "hsinchu-art-museum"
+    ],
+    "tagline": "走進中正路的舊有樂館",
+    "highlights": "老戲院門面、放映與護城河"
+  },
+  "hsinchu-art-museum": {
+    "history": "館舍前身是日治時期的新竹市役所，現以展覽延續這座市定古蹟的公共用途。",
+    "features": "看紅磚牆面、拱形入口和行政建築改作展間後留下的房間尺度。",
+    "walk": [
+      "由中央路看正面",
+      "入館依展場順序參觀",
+      "步行前往中央公園"
+    ],
+    "photo": "從館前公共走道斜拍磚牆與入口，展品照依當期展示規則。",
+    "faq": {
+      "question": "看展後還能去哪裡？",
+      "answer": "可沿中央路接中央公園，也可轉往中正路看州廳外觀。"
+    },
+    "extraPhoto": {
+      "path": "/images/nearby/hsinchu-art-museum-detail.webp",
+      "source": "https://hsinchuemap.tw/XmlImages/景點/010_新竹市美術館/03.jpg",
+      "alt": "新竹市美術館"
+    },
+    "tip": "先從中央路看舊市役所立面，再進館挑當期展覽；只看外觀也可安排短停。",
+    "notice": "展間的拍攝及動線依各檔展覽規定。",
+    "extraFaq": {
+      "question": "適合雨天順遊嗎？",
+      "answer": "可把室內展覽排在前面，雨勢轉小後再往中央公園。"
+    },
+    "related": [
+      "central-park",
+      "hsinchu-prefectural-hall",
+      "prefectural-library"
+    ],
+    "tagline": "在舊新竹市役所裡看展",
+    "highlights": "紅磚拱門、行政廳舍與展間"
+  },
+  "prefectural-library": {
+    "history": "州圖書館 1925 年落成，後曾作地方公共圖書館，修復後由咖啡門市進駐。",
+    "features": "觀察突出門廊、磚形柱紋與上層退縮，從街上就能看清立面的層次。",
+    "walk": [
+      "從文化街看門廊",
+      "沿人行道找側面角度",
+      "視門市營業情況入內"
+    ],
+    "photo": "從文化街公共空間拍門廊與柱列，避開進出門口的顧客。",
+    "faq": {
+      "question": "現在還能借書嗎？",
+      "answer": "現址是古蹟再利用的咖啡門市；原圖書館可從建築外觀認識。"
+    },
+    "extraPhoto": null,
+    "tip": "以文化街的街側立面為第一站，想喝咖啡再看門市時段與排隊狀況。",
+    "notice": "門廊同時是門市出入口，拍照時退到側邊。",
+    "extraFaq": {
+      "question": "只看古蹟要消費嗎？",
+      "answer": "街上的門廊和立面可直接欣賞；店內飲食依門市收費。"
+    },
+    "related": [
+      "east-gate",
+      "city-moat",
+      "dongmen-market"
+    ],
+    "tagline": "從文化街看百年圖書館門廊",
+    "highlights": "立面柱紋、街側門廊與古蹟再利用"
+  },
+  "fire-museum": {
+    "history": "消防博物館沿用舊消防廳舍，歷史建築和消防車文物保留了城市救災的記憶。",
+    "features": "比較街側車庫開口與上部高塔，再看館內舊車的水管與操作構造。",
+    "walk": [
+      "中山路看老廳舍",
+      "依公告入一樓看文物",
+      "預約者依時段到體驗區"
+    ],
+    "photo": "在公共人行道斜拍高塔與車庫，消防車通道保持淨空。",
+    "faq": {
+      "question": "一定要預約才能看展嗎？",
+      "answer": "一般參觀和互動體驗的規定分開，指定體驗先在消防局頁面查場次。"
+    },
+    "extraPhoto": null,
+    "tip": "先看一樓展示，若想參與防災體驗，按消防局公布的場次安排。",
+    "notice": "消防車通道及出入口須保持淨空。",
+    "extraFaq": {
+      "question": "想帶孩子看消防車要排多久？",
+      "answer": "只看一樓文物可以短停，預約體驗則把整段場次計入。"
+    },
+    "related": [
+      "hsinchu-prefectural-hall",
+      "image-museum",
+      "chenghuang-temple"
+    ],
+    "tagline": "看舊消防廳舍與消防車文物",
+    "highlights": "古蹟高塔、車庫與防災體驗"
+  },
+  "changhe-temple": {
+    "history": "竹塹郊商曾出資重修長和宮，也在此議事。媽祖及水仙尊王信仰與航運、經商生活相連。",
+    "features": "看北門街上的正面門額，再找廟埕與沿街商住空間的銜接。",
+    "walk": [
+      "北門街135號認門額",
+      "依參拜動線看殿前",
+      "出廟後往長和公園"
+    ],
+    "photo": "從廟口側邊把屋脊和北門街店屋納入同一畫面。",
+    "faq": {
+      "question": "長和宮和北門大街怎麼安排？",
+      "answer": "從老街南段向北走到宮前，可把宮旁公園當作休息點。"
+    },
+    "extraPhoto": {
+      "path": "/images/nearby/changhe-temple-detail.webp",
+      "source": "https://hsinchuemap.tw/XmlImages/景點/011_長和宮/03.jpg",
+      "alt": "長和宮"
+    },
+    "tip": "從北門街南端走進舊街，將長和宮排為看完街屋的停留點。",
+    "notice": "遇祭儀先從廟埕側邊觀察，避免跨過隊伍。",
+    "extraFaq": {
+      "question": "廟旁哪裡可歇腳？",
+      "answer": "沿北門街附近的公共道路接長和公園，在大榕樹旁休息。"
+    },
+    "related": [
+      "changhe-park",
+      "beimen-old-street",
+      "chenghuang-temple"
+    ],
+    "tagline": "沿北門街走進郊商信仰中心",
+    "highlights": "外媽祖廟、航運信仰與北門街"
+  },
+  "zhulian-temple": {
+    "history": "竹蓮寺的觀音信仰可追溯至早期小祠，後因地方捐地興建而逐步成為區域信仰場所。",
+    "features": "屋脊之外，也可看花窗雕飾、古匾及門面不同深度的層次。",
+    "walk": [
+      "竹蓮街至廟口",
+      "入廟看花窗與匾額",
+      "回街上用餐"
+    ],
+    "photo": "廟外斜拍門口與花窗，殿內先確認是否可拍攝。",
+    "faq": {
+      "question": "可以一路散步到車站嗎？",
+      "answer": "可從竹蓮街循南大路一帶的公共人行路線走向新竹車站。"
+    },
+    "extraPhoto": null,
+    "tip": "從車站步行時先到竹蓮街辨認廟口，留一段時間看細部花窗。",
+    "notice": "殿內拍照依廟方規定，遇人群時可改在街側取景。",
+    "extraFaq": {
+      "question": "只停二十分鐘可以看什麼？",
+      "answer": "先看廟口屋脊與門面，再選花窗或古匾其中一項細看。"
+    },
+    "related": [
+      "hsinchu-railway-station",
+      "nanda-police-dormitories",
+      "hsinchu-park"
+    ],
+    "tagline": "從竹蓮街看觀音廟的花窗與古匾",
+    "highlights": "觀音信仰、雕窗與廟口街景"
+  },
+  "hsinchu-prefectural-hall": {
+    "history": "州廳曾是日治時期的地方行政中心，現仍為新竹市政府辦公場所，保存為國定古蹟。",
+    "features": "從中正路看對稱窗列、中央入口及兩翼，辨認街景中完整的官署尺度。",
+    "walk": [
+      "從中正路看全景",
+      "沿公共步道看側翼",
+      "走向美術館或東門城"
+    ],
+    "photo": "站在街邊有足夠退距的公共人行空間拍立面，勿在車道中停留。",
+    "faq": {
+      "question": "適合直接進政府辦公區參觀嗎？",
+      "answer": "以街側看建築為主；要入內先查市府當日公告與開放範圍。"
+    },
+    "extraPhoto": null,
+    "tip": "適合從中正路看全景，接新竹市美術館時再比較兩座舊行政建築。",
+    "notice": "市府仍辦公，街側取景時保持入口通行。",
+    "extraFaq": {
+      "question": "週末可以看州廳嗎？",
+      "answer": "週末可從公共人行道看外觀；室內參觀依市府公告。"
+    },
+    "related": [
+      "hsinchu-art-museum",
+      "fire-museum",
+      "beimen-old-street"
+    ],
+    "tagline": "從中正路看舊州廳的官署立面",
+    "highlights": "國定古蹟、對稱兩翼與市府門廊"
+  },
+  "hsinchu-railway-station": {
+    "history": "新竹車站的歷史站房登錄為國定古蹟，同時保留日常臺鐵旅運功能。",
+    "features": "由站前看中央門廊、山牆與兩翼，注意建築正面和站前廣場的視線關係。",
+    "walk": [
+      "由前站抵達廣場",
+      "向外退看站房全景",
+      "循中正路或護城河進舊城"
+    ],
+    "photo": "從廣場側緣回拍站房，可避開大部分進出站人流。",
+    "faq": {
+      "question": "拍車站外觀要買月台票嗎？",
+      "answer": "站房外觀在站前公共空間觀賞；搭乘列車依臺鐵票務規則。"
+    },
+    "extraPhoto": null,
+    "tip": "搭車前先從前站廣場看歷史站房，趕車時把拍照留到抵達後。",
+    "notice": "列車與月台區遵守臺鐵動線，廣場拍照別堵住出入口。",
+    "extraFaq": {
+      "question": "只有轉車空檔可以看哪一面？",
+      "answer": "出前站到中華路側廣場，回身就能看正立面。"
+    },
+    "related": [
+      "city-moat",
+      "east-gate",
+      "zhulian-temple"
+    ],
+    "tagline": "從前站廣場回望新竹歷史站房",
+    "highlights": "站房山牆、前站廣場與臺鐵"
+  },
+  "east-gate": {
+    "history": "迎曦門保留了竹塹城石城的一段記憶，是舊城至今僅存的城門。",
+    "features": "由外側辨認城台、門洞和上部屋頂，並看圓環道路如何向外放射。",
+    "walk": [
+      "從中正路看圓環全景",
+      "沿指定通道到廣場",
+      "回地面接東門市場"
+    ],
+    "photo": "在廣場邊緣低角度收城台和屋簷，先確認腳下與周圍人流。",
+    "faq": {
+      "question": "哪裡可以安全走到城門旁？",
+      "answer": "走有標示的行人通道，避開圓環車道。"
+    },
+    "extraPhoto": null,
+    "tip": "先在圓環外辨識城門，想近看城台再找行人通道。",
+    "notice": "請按號誌或指定通道通行，勿把圓環當作行人穿越線。",
+    "extraFaq": {
+      "question": "能把市場和城門合在一站嗎？",
+      "answer": "可先看城門，再從地面道路走到大同路的東門市場。"
+    },
+    "related": [
+      "dongmen-market",
+      "city-moat",
+      "prefectural-library"
+    ],
+    "tagline": "在圓環步行看竹塹城最後一座城門",
+    "highlights": "城台、門洞與圓環街廓"
+  },
+  "central-park": {
+    "history": "中央公園於 1991 年啟用，市府後續以兒童遊憩為主題改造。",
+    "features": "把遊具區與綠地當成兩個觀察點，看遊具、草地和街邊步道如何彼此銜接。",
+    "walk": [
+      "中央路與東大路旁入園",
+      "沿外圈看遊具入口",
+      "到園內休息區集合"
+    ],
+    "photo": "從遊戲區外緣拍草地和遊具，避免近距離拍陌生孩子。",
+    "faq": {
+      "question": "同行有人不玩遊具，怎麼安排？",
+      "answer": "可坐在園內看得到遊具的位置，把活動與休息分成兩段。"
+    },
+    "extraPhoto": {
+      "path": "/images/nearby/central-park-detail.webp",
+      "source": "https://hsinchuemap.tw/XmlImages/景點/008_中央公園/03.jpg",
+      "alt": "中央公園"
+    },
+    "tip": "帶孩子時先繞遊具外圍選設施，同行者可以在旁邊等候。",
+    "notice": "遊具依現場年齡與使用指示，攝影避開陌生孩子近景。",
+    "extraFaq": {
+      "question": "有雨時怎麼替換這站？",
+      "answer": "可沿中央路把戶外停留換成新竹市美術館看展。"
+    },
+    "related": [
+      "hsinchu-art-museum",
+      "prefectural-library",
+      "city-moat"
+    ],
+    "tagline": "把孩子的遊戲時間留在中央路旁",
+    "highlights": "主題遊具、城市綠地與休息區"
+  },
+  "changhe-park": {
+    "history": "公園自 1992 年落成後成為北門街一帶居民的休憩場域，更新後保留大榕樹作為中心。",
+    "features": "在樹下看廣場和環園步道，區分通過動線與能停留的座位。",
+    "walk": [
+      "從長和宮方向抵達",
+      "走往榕樹公廣場",
+      "繞環園步道後折返"
+    ],
+    "photo": "將榕樹枝冠與廣場邊緣一起收進畫面。",
+    "faq": {
+      "question": "能與廟宇安排同一站嗎？",
+      "answer": "可先參拜長和宮，再在榕樹旁歇腳或散步。"
+    },
+    "extraPhoto": null,
+    "tip": "這站適合安排短休或散步，可先到榕樹公廣場再決定是否繞園。",
+    "notice": "慢行和運動空間相鄰，停下拍照時站到主步道旁。",
+    "extraFaq": {
+      "question": "只留十五分鐘怎麼走？",
+      "answer": "從長和宮方向進入，走到大榕樹廣場即可折返。"
+    },
+    "related": [
+      "changhe-temple",
+      "beimen-old-street",
+      "xiya-park"
+    ],
+    "tagline": "在北門街旁的大榕樹下歇腳",
+    "highlights": "榕樹公廣場、座椅與環園步道"
+  },
+  "city-moat": {
+    "history": "護城河今日已是舊城水岸步道，市府曾整修河岸並補入水生植物及坡道。",
+    "features": "中央路至世界街段可比較河面、岸邊植栽和跨越小橋的不同高度。",
+    "walk": [
+      "林森路接水岸",
+      "走至東門城一帶",
+      "往世界街看水生植物後離開"
+    ],
+    "photo": "從橋上朝河道取縱深，不跨入飛石或水中取景。",
+    "faq": {
+      "question": "只想選一小段怎麼走？",
+      "answer": "從東門城附近進入，朝世界街走一段後由街側離開。"
+    },
+    "extraPhoto": null,
+    "tip": "若想看水生植物和親水設施，可優先走中央路至世界街一段。",
+    "notice": "水岸濕滑時留在高處鋪面，避免踩河中踏石。",
+    "extraFaq": {
+      "question": "從臺鐵車站可以接水岸嗎？",
+      "answer": "可由站前向市中心步行，經林森路一帶接護城河公共步道。"
+    },
+    "related": [
+      "east-gate",
+      "hsinchu-railway-station",
+      "dongmen-market"
+    ],
+    "tagline": "沿舊城水岸走到東門圓環",
+    "highlights": "水生植物、河岸坡道與城門"
+  },
+  "black-bat-squadron-museum": {
+    "history": "陳列館以空軍黑蝙蝠中隊為主題，東大路館前綠地後來也納入飛行意象。",
+    "features": "先從館前看弧形鋼構與飛翼裝置，再用館內文物理解任務和隊員生活。",
+    "walk": [
+      "東大路找館前飛行裝置",
+      "入館看文物",
+      "回館前廣場辨認飛行主題"
+    ],
+    "photo": "從公共步道側拍鋼構弧線與館舍，館內依展場規則。",
+    "faq": {
+      "question": "館舍休息時還能看什麼？",
+      "answer": "館前公共空間的飛行裝置可從步道觀察，進館另查時段。"
+    },
+    "extraPhoto": null,
+    "tip": "先看館前飛行裝置，再進館讀中隊文物，理解展品會更容易。",
+    "notice": "館內依展覽規則拍攝，戶外裝置請由公共步道觀察。",
+    "extraFaq": {
+      "question": "館前公園要和室內一起排嗎？",
+      "answer": "可先在館前停留十幾分鐘，再留時間閱讀館內文物說明。"
+    },
+    "related": [
+      "hsinchu-art-museum",
+      "central-park",
+      "water-intake-museum"
+    ],
+    "tagline": "從飛行裝置走入黑蝙蝠中隊史",
+    "highlights": "館前飛翼裝置、空軍文物與隊史"
+  },
+  "water-intake-museum": {
+    "history": "保留的新竹水道取水口讓人看見城市早期用水的工程設施。",
+    "features": "看取水設施與岸邊的相對位置，再對照館內解說辨認水流如何被引入。",
+    "walk": [
+      "東勢街抵達館區",
+      "從標示找取水口",
+      "依展覽方向讀工程資料"
+    ],
+    "photo": "從開放步道拍取水構造與周圍環境，勿越過圍欄。",
+    "faq": {
+      "question": "中午能不能入館？",
+      "answer": "館方將上午與下午分開開放，請避開中午休息時段。"
+    },
+    "extraPhoto": null,
+    "tip": "把上午與下午分開排，午間空檔可留給其他市區景點。",
+    "notice": "歷史水工設施以開放路線觀覽，勿進圍欄內。",
+    "extraFaq": {
+      "question": "館內要先讀什麼？",
+      "answer": "先找取水口與歷史水道的解說，再回看現場構造。"
+    },
+    "related": [
+      "glass-museum",
+      "hsinchu-park",
+      "green-light-park"
+    ],
+    "tagline": "從取水口讀懂新竹早期水道",
+    "highlights": "取水設施、工程解說與岸邊構造"
+  },
+  "glass-museum": {
+    "history": "麗池旁的館舍前身為新竹州自治會館，轉為博物館後保存並展示地方玻璃工藝。",
+    "features": "由池畔看館舍，再在展間比較玻璃的厚薄、透明度和光線下的色澤。",
+    "walk": [
+      "從麗池步道看外觀",
+      "入館看玻璃展示",
+      "回池畔散步"
+    ],
+    "photo": "在池畔找能同時看見館舍和水面的角度；展品照依館方規定。",
+    "faq": {
+      "question": "新竹市民參觀要買票嗎？",
+      "answer": "觀光署列有市民憑證免票條件，入館前可一併查館方最新公告。"
+    },
+    "extraPhoto": {
+      "path": "/images/nearby/glass-museum-detail.webp",
+      "source": "https://hsinchuemap.tw/XmlImages/景點/011_玻璃工藝博物館/02.jpg",
+      "alt": "玻璃工藝博物館"
+    },
+    "tip": "從麗池方向進館便於同時看建築，想細看作品時留意最後售票時間。",
+    "notice": "展間以現場拍攝規範為準，近展櫃時照顧同行孩童。",
+    "extraFaq": {
+      "question": "玻璃館和公園是同一張票嗎？",
+      "answer": "公園公共園地可直接進入，玻璃館門票另購。"
+    },
+    "related": [
+      "hsinchu-park",
+      "hsinchu-zoo",
+      "confucius-temple"
+    ],
+    "tagline": "從麗池畔的老館舍看新竹玻璃",
+    "highlights": "舊自治會館、玻璃展品與池畔外觀"
+  },
+  "hsinchu-park": {
+    "history": "新竹公園延續了舊城近郊的公共遊憩用途，麗池曾是市民划船和聚會的地方。",
+    "features": "九曲橋、池畔涼亭和近岸展館可放在同一條視線內比較。",
+    "walk": [
+      "由公園路入園",
+      "沿麗池繞行到橋邊",
+      "選玻璃館或動物園延伸"
+    ],
+    "photo": "在池對岸把小橋與倒影收進畫面，陰天也能拍出水岸層次。",
+    "faq": {
+      "question": "要進動物園才能逛麗池嗎？",
+      "answer": "麗池公共園地可直接散步；動物園有獨立入口和票務。"
+    },
+    "extraPhoto": null,
+    "tip": "只想散步時把麗池當中心，帶孩子再選動物園或館舍其中一站。",
+    "notice": "園內公共步道與各館舍的入場辦法各自適用。",
+    "extraFaq": {
+      "question": "第一次到麗池從哪側取景？",
+      "answer": "從池畔步道找看得到橋和涼亭的角度，保留水面倒影。"
+    },
+    "related": [
+      "glass-museum",
+      "hsinchu-zoo",
+      "confucius-temple"
+    ],
+    "tagline": "以麗池為中心串起新竹公園",
+    "highlights": "九曲橋、園地與池畔館舍"
+  },
+  "confucius-temple": {
+    "history": "新竹市孔廟登錄為歷史建築，祭孔活動延續了場地的禮儀用途。",
+    "features": "從殿前中線看廣場、院落與殿堂的前後次序，與周圍公園步道形成不同空間。",
+    "walk": [
+      "公園路與東山路口找入口",
+      "在廣場辨認中軸",
+      "依開放範圍看殿堂"
+    ],
+    "photo": "在廣場外側以門框構圖，祭典時勿佔用人員進出的中線。",
+    "faq": {
+      "question": "遇到祭孔活動可以隨意進出嗎？",
+      "answer": "按當天公告及活動動線通行，可從開放區觀禮。"
+    },
+    "extraPhoto": null,
+    "tip": "先在殿前廣場觀察中軸，入內時以當日開放區域為限。",
+    "notice": "祭孔或活動時優先遵循工作人員引導。",
+    "extraFaq": {
+      "question": "孔廟和麗池可以順走嗎？",
+      "answer": "可由公園路一帶串聯，先看殿前廣場，再接麗池周邊步道。"
+    },
+    "related": [
+      "hsinchu-park",
+      "glass-museum",
+      "hsinchu-zoo"
+    ],
+    "tagline": "沿殿前中軸看新竹文廟",
+    "highlights": "殿前廣場、祭孔空間與門庭"
+  },
+  "green-light-park": {
+    "history": "公園更新把都市滯洪納入遊憩設計，園地兼有休息、排水及防風植栽的用途。",
+    "features": "對照凹地、透水鋪面與步道高差，從復古汲水器認識園中的水主題。",
+    "walk": [
+      "從鐵道路旁進園",
+      "循鋪面看滯洪低地",
+      "沿林蔭外圈折返"
+    ],
+    "photo": "由步道側邊把低地植栽與鋪面界線拍進畫面。",
+    "faq": {
+      "question": "下雨後適合踩進低地嗎？",
+      "answer": "留在既有鋪面觀察；低地有積水或泥濘時繞行。"
+    },
+    "extraPhoto": null,
+    "tip": "想理解滯洪設計可從外圈看低地和鋪面高差，雨後尤其容易辨認水流方向。",
+    "notice": "雨後留在既有鋪面，低窪積水處請繞行。",
+    "extraFaq": {
+      "question": "推車要走哪裡？",
+      "answer": "優先走鋪面的外圍步道，遇高差或積水就原路轉回。"
+    },
+    "related": [
+      "central-park",
+      "water-intake-museum",
+      "hsinchu-park"
+    ],
+    "tagline": "邊散步邊看鐵道路旁的滯洪設計",
+    "highlights": "透水鋪面、滯洪低地與復古汲水器"
+  },
+  "hsinchu-zoo": {
+    "history": "動物園創立於 1936 年，後經改建，園區沿著新竹公園一帶的既有地形配置。",
+    "features": "從觀察窗看動物如何在不同區域活動，並讀展區標示辨認食性與棲地。",
+    "walk": [
+      "食品路售票入口查看導覽圖",
+      "依體力選主要展區",
+      "從出口接麗池或公園路"
+    ],
+    "photo": "隔著玻璃拍攝時關閉閃光，使用觀察窗邊緣減少反光。",
+    "faq": {
+      "question": "比較晚到，還能入園嗎？",
+      "answer": "售票與閉園時間不同；先確認最後入園時間，再估算看展區所需時間。"
+    },
+    "extraPhoto": null,
+    "tip": "先選最想看的展區，餘下時間按動物活動狀況與同行體力分配。",
+    "notice": "玻璃前請勿敲擊，拍攝關掉閃光，不用食物引誘動物。",
+    "extraFaq": {
+      "question": "可以等看完麗池再買票嗎？",
+      "answer": "可以，但須預留最後售票前抵達入口的時間。"
+    },
+    "related": [
+      "hsinchu-park",
+      "glass-museum",
+      "confucius-temple"
+    ],
+    "tagline": "從食品路入園，挑動物觀察路線",
+    "highlights": "歷史動物園、動物展區與觀察窗"
+  },
+  "science-park-museum": {
+    "history": "探索館使用園區創立初期的第 16 棟標準廠房，透過館舍和常設展呈現科技產業發展。",
+    "features": "由外部辨認標準廠房的簡潔量體，入內按時間順序閱讀園區沿革與展示。",
+    "walk": [
+      "科技五路找第16棟",
+      "先看園區沿革",
+      "到常設展比較不同產業主題"
+    ],
+    "photo": "由對外開放區拍館舍或入口標識；周邊工作場域依現場限制。",
+    "faq": {
+      "question": "能把探索館排在週末嗎？",
+      "answer": "館方以平日開放為主；遇連假或活動先查公告。"
+    },
+    "extraPhoto": null,
+    "tip": "平日安排一段館內時間，從早期標準廠房看起，再讀園區產業沿革。",
+    "notice": "周邊仍有園區工作空間，依公開參觀區域行走。",
+    "extraFaq": {
+      "question": "如何辨認探索館？",
+      "answer": "以科技五路1號與第16棟標準廠房的入口標誌為目標。"
+    },
+    "related": [
+      "eighteen-peaks",
+      "gaofeng-botanical-garden",
+      "water-intake-museum"
+    ],
+    "tagline": "從標準廠房看新竹科技產業的起點",
+    "highlights": "早期廠房、園區沿革與常設展"
+  },
+  "gaofeng-botanical-garden": {
+    "history": "高峰植物園源自 1932 年設立的新竹州立赤土崎林業試驗場，園內保留不同樹種所構成的林地。",
+    "features": "從入口向內看林冠高低及林下光線，植物細節可在步道旁拍攝。",
+    "walk": [
+      "高翠路與寶山路口辨入口",
+      "沿林蔭步道辨認植物",
+      "依時間沿原路返回"
+    ],
+    "photo": "用步道側邊的枝葉作前景拍林線，留在步道上取景。",
+    "faq": {
+      "question": "第一次來要走完整座植物園嗎？",
+      "answer": "可先選入口附近的一段，設定回程時間再往林內走。"
+    },
+    "extraPhoto": null,
+    "tip": "第一次可選短程原路折返，留時間停下來辨認不同樹種。",
+    "notice": "有雨或落葉濕滑時留在既有步道。",
+    "extraFaq": {
+      "question": "想拍植物要怎麼安排？",
+      "answer": "沿步道挑自然光較亮的位置，用近拍記錄葉片，再補一張林相全景。"
+    },
+    "related": [
+      "eighteen-peaks",
+      "minghu-park",
+      "qingcao-lake"
+    ],
+    "tagline": "走入舊林業試驗場的林蔭步道",
+    "highlights": "試驗場歷史、林冠與植物觀察"
+  },
+  "eighteen-peaks": {
+    "history": "十八尖山是新竹市區長期使用的丘陵遊憩空間，林間步道是主要遊覽方式。",
+    "features": "從導覽圖辨認山路分支和坡向，留意坡段、林蔭與轉彎處的視線變化。",
+    "walk": [
+      "博愛街登山口看圖",
+      "朝主步道上行至選定折返點",
+      "走原入口回市區"
+    ],
+    "photo": "用步道彎處的樹冠拍縱深，挑有停留空間的位置。",
+    "faq": {
+      "question": "不熟路怎麼避免走錯出口？",
+      "answer": "先記入口名稱及導覽圖上的交叉點，第一次可沿原路下山。"
+    },
+    "extraPhoto": null,
+    "tip": "在入口先看路線圖，再依團員體力設定折返點。",
+    "notice": "轉彎和坡段會遇其他步行者，拍攝時移到寬處。",
+    "extraFaq": {
+      "question": "從哪個入口開始較容易記路？",
+      "answer": "以博愛街5巷登山口定位，走主步道後沿原路折返。"
+    },
+    "related": [
+      "gaofeng-botanical-garden",
+      "hsinchu-park",
+      "minghu-park"
+    ],
+    "tagline": "從博愛街上山，按體力安排折返",
+    "highlights": "市區丘陵、林蔭主步道與坡段"
+  },
+  "minghu-park": {
+    "history": "明湖公園在 2020 年完成環境改造，保留林地並增設連往青草湖的景觀高架步道。",
+    "features": "注意步道如何沿著既有喬木轉向；從地面與高架段分別看樹幹及樹冠。",
+    "walk": [
+      "由明湖路側進園",
+      "走林蔭步道到高架段",
+      "視腳力接青草湖或原路回"
+    ],
+    "photo": "從步道的開闊停留點側拍樹影及轉折，避免在狹段架腳架。",
+    "faq": {
+      "question": "想看湖景要另外搭車嗎？",
+      "answer": "園內景觀步道可連向青草湖；出發前留意現場開放與方向標示。"
+    },
+    "extraPhoto": {
+      "path": "/images/nearby/minghu-park-detail.webp",
+      "source": "https://hsinchuemap.tw/XmlImages/景點/010_明湖公園/02.jpg",
+      "alt": "明湖公園"
+    },
+    "tip": "用地面林蔭與高架步道兩個高度看樹；有餘裕再延伸湖畔。",
+    "notice": "高架較窄的路段保持通行，拍照選較寬的停留處。",
+    "extraFaq": {
+      "question": "只逛公園多留多少時間？",
+      "answer": "預留約半小時走林蔭段；接青草湖的時間另計。"
+    },
+    "related": [
+      "qingcao-lake",
+      "gaofeng-botanical-garden",
+      "eighteen-peaks"
+    ],
+    "tagline": "從樹冠間的高架步道接青草湖",
+    "highlights": "保留林地、高架步道與湖畔連通"
+  },
+  "qingcao-lake": {
+    "history": "青草湖的遊覽以湖畔公共空間為主，水域遊憩與明湖公園是不同的行程選項。",
+    "features": "沿岸比較開闊水面和樹蔭段，橋面、岸線和倒影適合作為觀察線索。",
+    "walk": [
+      "明湖路1075巷抵達湖畔",
+      "沿岸找有水景的步道",
+      "接明湖公園或折返"
+    ],
+    "photo": "從岸邊公共步道拍橋與倒影，勿走下斜坡靠近水面。",
+    "faq": {
+      "question": "只看湖需要參加水上活動嗎？",
+      "answer": "可直接選公共步道散步，水域遊憩依業者時段及現場條件。"
+    },
+    "extraPhoto": null,
+    "tip": "看倒影可選風較小的時段，步行與水域活動可分開安排。",
+    "notice": "遇濕滑坡岸不要為了靠近水面而離開公共步道。",
+    "extraFaq": {
+      "question": "短停留可以選湖哪邊？",
+      "answer": "由明湖路1075巷就近接湖畔，走到看得到水面的岸段再折返。"
+    },
+    "related": [
+      "minghu-park",
+      "gaofeng-botanical-garden",
+      "eighteen-peaks"
+    ],
+    "tagline": "在風小時沿青草湖看橋與倒影",
+    "highlights": "明湖路湖畔、岸線與湖面倒影"
+  },
+  "green-grassland": {
+    "history": "青青草原是香山的大型戶外遊憩地，草地、步道和溜滑梯利用緩坡分布。",
+    "features": "看草坡如何從開闊平台接下方遊戲區，帶孩子可先觀察出入口再下坡。",
+    "walk": [
+      "草原路找入口",
+      "先走草地外緣",
+      "選開放中的遊具或由平緩路段折返"
+    ],
+    "photo": "從坡緣拍整片草地，想拍滑梯時站到出口動線外。",
+    "faq": {
+      "question": "下雨後能玩哪些區域？",
+      "answer": "以現場開放及地面情況為準，濕坡和濕滑遊具可改走鋪面。"
+    },
+    "extraPhoto": {
+      "path": "/images/nearby/green-grassland-detail.webp",
+      "source": "https://hsinchuemap.tw/XmlImages/景點/005_青青草原/02.jpg",
+      "alt": "青青草原"
+    },
+    "tip": "先沿坡面外緣觀察，帶孩子時再從開放區選遊具。",
+    "notice": "濕坡及溜滑梯出口留意速度與間距。",
+    "extraFaq": {
+      "question": "帶長輩可以不下坡嗎？",
+      "answer": "可在草地外緣較平緩的地方停留，看完草原就原路返回。"
+    },
+    "related": [
+      "xiangshan-railway-station",
+      "xiangshan-tianhou-temple",
+      "qingcao-lake"
+    ],
+    "tagline": "從香山草坡看開闊地景與親子遊具",
+    "highlights": "草坡、步道與溜滑梯"
+  },
+  "xiangshan-tianhou-temple": {
+    "history": "香山天后宮早年靠近海濱，街巷和廟埕留下聚落與海岸相連的線索。",
+    "features": "從正面比較三川殿較寬的中央入口與兩側，再看門邊抱鼓石。",
+    "walk": [
+      "中華路五段420巷進廟埕",
+      "看三川殿及石雕",
+      "沿原巷回主要道路"
+    ],
+    "photo": "從廟埕側面用斜角保留三道入口，避免站在參拜主線上。",
+    "faq": {
+      "question": "和香山車站能合排嗎？",
+      "answer": "可以同區順遊；步行前用地圖確認可步行的人行路段。"
+    },
+    "extraPhoto": null,
+    "tip": "先看三川殿正面和廟埕，再從兩側比較入口寬度。",
+    "notice": "祭祀期間留出殿口及廟埕主線。",
+    "extraFaq": {
+      "question": "只想看古建築要留多久？",
+      "answer": "可在廟埕停留約二十分鐘，觀察中央入口、抱鼓石與屋簷。"
+    },
+    "related": [
+      "xiangshan-railway-station",
+      "xiangshan-crab-boardwalk",
+      "green-grassland"
+    ],
+    "tagline": "在香山舊街看三川殿與海濱信仰",
+    "highlights": "三川殿、抱鼓石與聚落廟埕"
+  },
+  "xiangshan-railway-station": {
+    "history": "前身為香山驛的木造站房是市定古蹟，今日仍辦理臺鐵旅運。",
+    "features": "由站外看木材立面、屋簷和候車入口，公共空間與月台功能各自分明。",
+    "walk": [
+      "由站前找木造正面",
+      "步行看側面屋簷",
+      "依班次回到候車區"
+    ],
+    "photo": "在站前公共空間拍木站房，可留進站旅客作尺度。",
+    "faq": {
+      "question": "到月台拍照要注意什麼？",
+      "answer": "勿跨越安全線或進入軌道，出入月台依臺鐵規定。"
+    },
+    "extraPhoto": null,
+    "tip": "把站房外觀排在列車抵達後或離站前的空檔。",
+    "notice": "站前廣場取景安全方便，軌道與月台區遵照臺鐵規定。",
+    "extraFaq": {
+      "question": "拍木造站房從哪側開始？",
+      "answer": "從站前公共空間看正面，再沿站外可行走處觀察側面。"
+    },
+    "related": [
+      "xiangshan-tianhou-temple",
+      "xiangshan-crab-boardwalk",
+      "green-grassland"
+    ],
+    "tagline": "在還有列車停靠的木造老站看屋簷",
+    "highlights": "木造站房、候車空間與鐵道"
+  },
+  "xiangshan-crab-boardwalk": {
+    "history": "賞蟹步道把香山濕地的潮間帶觀察集中在開放路徑，讓遊客從步道上看泥灘。",
+    "features": "潮退後留意蟹洞周圍的活動，安靜等候比沿路追趕更容易看清。",
+    "walk": [
+      "查當天潮汐與公告",
+      "從指定入口上步道",
+      "在欄杆內觀察後原路回"
+    ],
+    "photo": "使用變焦拍泥灘上的活動，保留步道彎曲線條可交代觀察環境。",
+    "faq": {
+      "question": "漲潮時還能走嗎？",
+      "answer": "步道開放依當月表及現場風潮而變，先查看濕地生態網。"
+    },
+    "extraPhoto": {
+      "path": "/images/nearby/xiangshan-crab-boardwalk-detail.webp",
+      "source": "https://hsinchuemap.tw/XmlImages/景點/008_香山濕地賞蟹步道/02.jpg",
+      "alt": "香山濕地賞蟹步道"
+    },
+    "tip": "以當日潮位和開放表安排出發時間，退潮露出泥灘再觀察。",
+    "notice": "在欄杆內步行，不踩泥灘、不抓蟹。",
+    "extraFaq": {
+      "question": "步道臨時關閉後可以改去哪？",
+      "answer": "可換成香山車站看木造站房，或沿公共道路前往香山天后宮。"
+    },
+    "related": [
+      "xiangshan-tianhou-temple",
+      "xiangshan-railway-station",
+      "coastal-cycleway"
+    ],
+    "tagline": "看潮汐，沿步道觀察泥灘招潮蟹",
+    "highlights": "潮間帶、招潮蟹與彎曲賞蟹步道"
+  },
+  "hsinchu-fishing-harbor": {
+    "history": "南寮一帶的漁港仍有船隻與漁業活動，近旁的遊客區則提供看港與海岸散步的空間。",
+    "features": "觀察港池內船筏停靠方向、防波設施與草坪之間的空間差異。",
+    "walk": [
+      "旅遊服務中心辨方向",
+      "走開放岸段看港池",
+      "回草坪與遊客區"
+    ],
+    "photo": "從開放岸邊把船列及港池拍在一起，保留作業區安全距離。",
+    "faq": {
+      "question": "可以沿碼頭走到作業區嗎？",
+      "answer": "只走對遊客開放的岸段，有禁止通行標示即折返。"
+    },
+    "extraPhoto": null,
+    "tip": "先走港池遊客側看漁船，再回草坪與服務中心一帶休息。",
+    "notice": "船隻作業及車輛區不要停留拍攝。",
+    "extraFaq": {
+      "question": "帶孩子要選哪一段？",
+      "answer": "先看開放港池或草坪，風大時縮短岸側停留。"
+    },
+    "related": [
+      "coastal-cycleway",
+      "gangnan-canal-park",
+      "xiangshan-crab-boardwalk"
+    ],
+    "tagline": "從南寮草坪走到港池看漁船",
+    "highlights": "港池、停泊船隻與岸側步行"
+  },
+  "gangnan-canal-park": {
+    "history": "市府 2018 年啟動港南運河親水再造，以水岸整治串接兒童遊憩與散步空間。",
+    "features": "北側是遊具及遊憩區，往南可看沿水平台與水岸步道的變化。",
+    "walk": [
+      "海埔路抵達北側",
+      "經遊具區往運河",
+      "沿水岸步道到開放平台"
+    ],
+    "photo": "由岸側斜拍步道和水面，日落前可在觀景區取遠景。",
+    "faq": {
+      "question": "親子短遊怎麼安排？",
+      "answer": "先在北側遊憩區活動，再走較短的水岸段折返。"
+    },
+    "extraPhoto": {
+      "path": "/images/nearby/gangnan-canal-park-detail.webp",
+      "source": "https://hsinchuemap.tw/XmlImages/景點/020_港南運河公園/02.jpg",
+      "alt": "港南運河公園"
+    },
+    "tip": "有孩子時先用北側遊憩區，散步行程再接水岸平台。",
+    "notice": "臨水段看好孩童，步道濕滑時繞到鋪面。",
+    "extraFaq": {
+      "question": "不騎車可只逛運河公園嗎？",
+      "answer": "可直接到海埔路入口，走一段水岸步道再折返。"
+    },
+    "related": [
+      "coastal-cycleway",
+      "hsinchu-fishing-harbor",
+      "xiangshan-crab-boardwalk"
+    ],
+    "tagline": "從北側遊戲區走向港南運河",
+    "highlights": "親水平台、運河步道與親子遊具"
+  },
+  "coastal-cycleway": {
+    "history": "這條沿海自行車路線把南寮、港南與香山的濱海景點串在一起，路況隨海風和潮間帶環境而變。",
+    "features": "比較河口、運河與濕地視野，利用各站牌或景點入口分段辨認位置。",
+    "walk": [
+      "南寮出發看風向",
+      "騎到港南設定折返",
+      "體力充足再延伸香山"
+    ],
+    "photo": "靠邊下車後從觀景處拍沿海道路，避免在行車線中央停留。",
+    "faq": {
+      "question": "第一次需要騎完整段嗎？",
+      "answer": "可以港南為折返點，尤其逆風時要為回程多留時間。"
+    },
+    "extraPhoto": null,
+    "tip": "出發前先估回程逆風，第一次可把港南當折返點。",
+    "notice": "共享路段放慢，拍照前靠邊停穩再下車。",
+    "extraFaq": {
+      "question": "可以把租車和住宿分開安排嗎？",
+      "answer": "可從市區搭車到南寮看租車選項，回程仍以同一端還車最容易掌握。"
+    },
+    "related": [
+      "hsinchu-fishing-harbor",
+      "gangnan-canal-park",
+      "xiangshan-crab-boardwalk"
+    ],
+    "tagline": "從南寮騎向港南和香山濕地",
+    "highlights": "河口、運河與濱海車道"
+  },
+  "xiya-park": {
+    "history": "西雅公園是客雅溪大公園串聯的一站，市府以水岸動線改善讓社區公園可與鄰近河岸相接。",
+    "features": "找園路旁的樹蔭和座椅，觀察開敞草地與溪側步道之間的距離。",
+    "walk": [
+      "循中山路旁入口進園",
+      "沿園路找座椅歇腳",
+      "回中山路往北門街方向"
+    ],
+    "photo": "在園路彎處拍座椅、樹冠與草地，將休息的人留在遠景。",
+    "faq": {
+      "question": "這站適合安排短休嗎？",
+      "answer": "可在園內休息後原路回天公壇，或繼續按舊城路線往北門大街。"
+    },
+    "extraPhoto": null,
+    "tip": "先在林蔭歇腳，再決定原路折返或接北門大街。",
+    "notice": "從公園往中山路時走行人出入口與有號誌路口。",
+    "extraFaq": {
+      "question": "帶幼童可以只走這一站嗎？",
+      "answer": "可。從天公壇走溪畔到西雅公園休息，再按原路或公共道路折回。"
+    },
+    "related": [
+      "keya-creek-greenway",
+      "beimen-old-street",
+      "changhe-park"
+    ],
+    "tagline": "在往舊城的路上找溪畔樹蔭",
+    "highlights": "林蔭園路、休憩座椅與溪畔連接"
+  },
+  "keya-creek-greenway": {
+    "history": "天公壇旁的客雅溪段納入市府生活水岸環境計畫，整治目標包括串聯公園和改善步行動線。",
+    "features": "沿公共步道看護岸、濱水植被與對岸地標；現勘照可用來理解改造前後的位置。",
+    "walk": [
+      "從天公壇公園找溪畔步道",
+      "沿開放溪岸往西雅",
+      "遇封閉回到中山路"
+    ],
+    "photo": "從欄杆內側隔河拍九龍柱和水岸，避開泥岸。",
+    "faq": {
+      "question": "遇到河岸工區要怎麼走？",
+      "answer": "不穿越圍籬，回公共道路後再依西雅公園或天公壇的入口導航。"
+    },
+    "extraPhoto": null,
+    "tip": "這一段適合先走溪畔，再到西雅公園找座椅休息。",
+    "notice": "遇封閉或泥濘不要跨欄，回中山路接地面步行。",
+    "extraFaq": {
+      "question": "如果只想看九龍柱和河景怎麼走？",
+      "answer": "從天公壇公園下到開放的溪畔步道，在有欄杆處回望河岸與公園。"
+    },
+    "related": [
+      "xiya-park",
+      "beimen-old-street",
+      "dongmen-market"
+    ],
+    "tagline": "沿天公壇旁的客雅溪走到西雅",
+    "highlights": "九龍柱對景、溪岸植栽與公共步道"
+  },
+  "beimen-old-street": {
+    "history": "北門大街曾是竹塹城向外通行及經商的要道，街上留有宗祠、商號及舊店屋。",
+    "features": "比較不同店屋的門面寬窄、拱廊、招牌及街線，宗祠與商店的入口尺度也不相同。",
+    "walk": [
+      "由城隍廟一帶進北門街",
+      "看沿街店屋及宗祠",
+      "依體力到長和宮或轉往中央路"
+    ],
+    "photo": "在街側騎樓外拍連續立面，民宅門內與住戶活動留給私人空間。",
+    "faq": {
+      "question": "古宅可以直接走進去嗎？",
+      "answer": "公共街道可步行，入內請看各古蹟或店家的開放公告。"
+    },
+    "extraPhoto": null,
+    "tip": "白天先看店屋立面，想走長一點就到長和宮再折回中央路。",
+    "notice": "騎樓仍有居民和店家出入，拍照留出走道。",
+    "extraFaq": {
+      "question": "從哪邊走對第一次最容易？",
+      "answer": "從城隍廟一帶沿北門街往北，認得長和宮後再決定是否回頭。"
+    },
+    "related": [
+      "chenghuang-temple",
+      "changhe-temple",
+      "dongmen-market"
+    ],
+    "tagline": "沿竹塹舊商路看宗祠、廟宇和老店屋",
+    "highlights": "北門街騎樓、宗祠與郊商信仰"
+  },
+  "dongmen-market": {
+    "history": "東門市場曾匯集生鮮及服飾商家，後來青年餐飲進駐，白天與傍晚呈現不同使用方式。",
+    "features": "看市場門額和通道的分岔，沿不同走廊可比較早市攤位與晚間餐飲店面。",
+    "walk": [
+      "大同路86號找入口",
+      "沿主走道看各攤營業",
+      "餐後往迎曦門或臺鐵新竹站"
+    ],
+    "photo": "由大同路入口斜拍門額，市場內在走道邊停留，拍人物前先徵詢。",
+    "faq": {
+      "question": "白天和晚上哪時候比較適合？",
+      "answer": "想看採買選白天，要吃指定餐飲先查店訊，許多店傍晚才開始。"
+    },
+    "extraPhoto": {
+      "path": "/images/nearby/dongmen-market-detail.webp",
+      "source": "https://map.culture.tw/com/upload/baseImage/2025-01-12/9a4152c0-5c05-4832-8c8b-50978d4ba82d/日攤老闆.jpg",
+      "alt": "日攤老闆"
+    },
+    "tip": "按目的選早市或傍晚用餐，指定店家的營業時間先查清楚。",
+    "notice": "狹窄走道和攤前須留通行空間，取景時靠邊。",
+    "extraFaq": {
+      "question": "吃完要去哪裡搭臺鐵？",
+      "answer": "從大同路離開，可經迎曦門一帶走往新竹車站前站。"
+    },
+    "related": [
+      "east-gate",
+      "hsinchu-railway-station",
+      "beimen-old-street"
+    ],
+    "tagline": "白天逛老攤，傍晚走進市場吃飯",
+    "highlights": "公有市場通道、老攤位與晚間餐飲"
+  }
+}

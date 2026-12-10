@@ -1,0 +1,45 @@
+---
+export const prerender = true;
+
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import SectionHeading from '@/components/SectionHeading.astro';
+import { nearbyAreas, nearbyPlaces, nearbyUrl, oldTownWalkPath } from '@/data/nearby';
+---
+<BaseLayout title="新竹天公壇公園周邊景點" description="從天公壇公園出發，按舊城、城東、山湖與海岸規劃順遊。查每處景點的開放時間、實景照片和交通入口。">
+  <section class="page-hero">
+    <div class="container">
+      <h1>天公壇公園周邊景點</h1>
+      <p>從客雅溪畔出發，步行逛新竹舊城，或多留半天到青草湖與香山海岸。</p>
+      <nav class="button-row" aria-label="遊覽區域">
+        <a class="btn primary" href={oldTownWalkPath}>天公壇公園到東門市場步行路線</a>
+        {nearbyAreas.map((area, index) => <a class="btn" href={`#area-${index + 1}`}>{area}</a>)}
+      </nav>
+    </div>
+  </section>
+  {nearbyAreas.map((area, index) => (
+    <section class="section" id={`area-${index + 1}`}>
+      <div class="container">
+        <SectionHeading title={area} />
+        <div class="grid-3">
+          {nearbyPlaces.filter((place) => place.area === area).map((place) => (
+            <article class="card">
+              <img class="preview" src={place.image} alt={place.name} width="600" height="400" loading="lazy" decoding="async" />
+              <h3><a href={nearbyUrl(place.slug)}>{place.name}</a></h3>
+              <p>{place.description}</p>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+  ))}
+</BaseLayout>
+<style>
+  .preview {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+    border-radius: var(--radius-xl);
+    margin-bottom: 1rem;
+  }
+</style>
