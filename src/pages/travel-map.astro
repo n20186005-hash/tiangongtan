@@ -1,0 +1,138 @@
+---
+export const prerender = true;
+import BaseLayout from '@/layouts/BaseLayout.astro';
+---
+<BaseLayout title="新竹天公壇公園旅遊地圖｜五條半日路線與交通" description="從新竹天公壇公園出發，按車程、潮汐與孩子體力挑一條半日路線。對照十五個地圖編號，查停留時間、步行接駁和預約。" tracking={false}>
+  <article class="container atlas">
+    <header>
+      <p>新竹市　／　半日散步手冊</p>
+      <h1>天公壇公園出發，新竹五條半日路線地圖</h1>
+      <p>只有兩小時就走舊城。想聽鳥聲，清早往高峰植物園；想看招潮蟹，先查美山開放表。帶小孩可把半天留給麗池，想離開市區則往香山草坡。五條線各自成行，挑一條就好。</p>
+    </header>
+    <div class="spread" id="routes">
+      <figure>
+        <img src="/hsinchu-routes.svg" alt="新竹五線示意圖，西側由南寮往南到香山，東側從舊城到麗池，東南為植物園與青草湖。各站依下方編號排列。" width="300" height="460" />
+        <figcaption>上北下南，市區放大。虛線只標先後，過街與入口請看現場指標。</figcaption>
+      </figure>
+      <nav aria-label="五色路線索引">
+        <a href="#line-A" style="border-color:#9d381d"><strong>A　人文｜廟埕到城門</strong><br/>步行約 2–3 小時<br/>A1 天公壇公園 → A2 新竹都城隍廟 → A3 迎曦門（東門城）</a>
+        <a href="#line-B" style="border-color:#226337"><strong>B　生態｜林下走到湖邊</strong><br/>搭車與步行約 3–4 小時<br/>B1 高峰植物園 → B2 明湖公園 → B3 青草湖</a>
+        <a href="#line-C" style="border-color:#075e8b"><strong>C　濱海｜順著海岸往南</strong><br/>自駕約 4–5 小時<br/>C1 新竹漁港（南寮漁港） → C2 港南運河公園 → C3 香山濕地賞蟹步道</a>
+        <a href="#line-D" style="border-color:#69408a"><strong>D　親子｜麗池旁的半天</strong><br/>搭車與步行約 3–4.5 小時<br/>D1 玻璃工藝博物館 → D2 新竹公園 → D3 新竹市立動物園</a>
+        <a href="#line-E" style="border-color:#874f04"><strong>E　鄉野｜香山丘陵到木站房</strong><br/>包車或分段叫車約 3–4 小時<br/>E1 青青草原 → E2 香山天后宮 → E3 香山火車站</a>
+      </nav>
+    </div>
+    <p>以下是散客自助安排。時間從天公壇公園出發估算，含短暫休息，回程另列。車程供排程用，叫車等候、假日停車和正餐請再留時間。點站名可查入口與照片。</p>
+    <section id="line-A" style="border-color:#9d381d">
+      <h2>A　人文線｜廟埕到城門</h2>
+      <p><strong>步行約 2–3 小時</strong>。想看新竹的信仰與街市，從中山路往東走。避開午餐尖峰，把點心時間留給廟口。</p>
+      <h3><span style="background:#9d381d">A1</span> <a href="/guide/">天公壇公園</a></h3>
+      <p><strong>上午先逛 20–30 分鐘</strong>。從中山路 431 巷進公園，繞九龍柱看石雕與客雅溪。戶外免費免約，廟會時繞開隊伍。</p>
+      <h3><span style="background:#9d381d">A2</span> <a href="/nearby/chenghuang-temple/">新竹都城隍廟</a></h3>
+      <p><strong>午前留 25–40 分鐘</strong>。回中山路，循號誌過經國路，往廟口步行預留 20–30 分鐘。在攤棚邊抬頭找屋脊，參拜免費免約，餐費另計。</p>
+      <h3><span style="background:#9d381d">A3</span> <a href="/nearby/east-gate/">迎曦門（東門城）</a></h3>
+      <p><strong>中午前後留 15–25 分鐘</strong>。沿東門街往圓環走約 10–15 分鐘，循地下道指標到廣場看城門拱券。公共空間免費免約，別橫越車道。</p>
+      <p class="note">從城門步行回新竹車站另留 10–15 分鐘。想多看店屋，可另選北門大街那條舊城散步線。 <a href="https://tiangongtan.org.tw/?act=menuinfo&ml_id=20241112006">天公壇交通資訊</a> · <a href="/nearby/old-town-walk/">舊城步行路線</a></p>
+      <a href="#routes">回到地圖與索引 ↑</a>
+    </section>
+    <section id="line-B" style="border-color:#226337">
+      <h2>B　生態線｜林下走到湖邊</h2>
+      <p><strong>搭車與步行約 3–4 小時</strong>。喜歡觀鳥的人可趁清晨先走林下泥徑，再往西南到明湖路。雨後土徑濕滑，直接改走湖邊鋪面。</p>
+      <h3><span style="background:#226337">B1</span> <a href="/nearby/gaofeng-botanical-garden/">高峰植物園</a></h3>
+      <p><strong>清晨留 45–60 分鐘</strong>。從天公壇叫車到高翠路、寶山路一帶，預留 15–25 分鐘。免費免約，跟園內小圈指標找解說牌，聽鳥聲再停步。</p>
+      <h3><span style="background:#226337">B2</span> <a href="/nearby/minghu-park/">明湖公園</a></h3>
+      <p><strong>上午留 25–35 分鐘</strong>。叫車往明湖路約 10–20 分鐘。先沿老樹下的步道慢走，比較林緣和林下的光線，免費免約。</p>
+      <h3><span style="background:#226337">B3</span> <a href="/nearby/qingcao-lake/">青草湖</a></h3>
+      <p><strong>午前留 35–50 分鐘</strong>。循景觀步道往湖岸預留 10–20 分鐘，找背光的位置看水鳥，別餵食。公共岸線免費免約，水上活動另查。</p>
+      <p class="note">入林前先約好接車點，湖畔回天公壇預留 20–30 分鐘車程。 <a href="https://tourism.hccg.gov.tw/guide/attractions?item=3583">高峰植物園步道</a></p>
+      <a href="#routes">回到地圖與索引 ↑</a>
+    </section>
+    <section id="line-C" style="border-color:#075e8b">
+      <h2>C　濱海線｜順著海岸往南</h2>
+      <p><strong>自駕約 4–5 小時</strong>。適合想拍港景、看潮間帶的人。先看美山賞蟹步道當日開放表，再從可入場時間往前推約兩個半小時。</p>
+      <h3><span style="background:#075e8b">C1</span> <a href="/nearby/hsinchu-fishing-harbor/">新竹漁港（南寮漁港）</a></h3>
+      <p><strong>上午留 35–50 分鐘</strong>。天公壇開車往南寮旅遊服務中心約 20–35 分鐘。從公共岸邊看漁船，避開卸貨區，免費免約。</p>
+      <h3><span style="background:#075e8b">C2</span> <a href="/nearby/gangnan-canal-park/">港南運河公園</a></h3>
+      <p><strong>午前留 25–40 分鐘</strong>。往南開到海埔路，預留 15–25 分鐘。沿運河走一小段拍橋影，公共步道免費免約，留意自行車。</p>
+      <h3><span style="background:#075e8b">C3</span> <a href="/nearby/xiangshan-crab-boardwalk/">香山濕地賞蟹步道</a></h3>
+      <p><strong>白天開放時留 30–45 分鐘</strong>。往美山探索區開約 20–30 分鐘。先核對公告的通行時間、費用與導覽報名方式。只在架高步道看招潮蟹，別下泥灘。</p>
+      <p class="note">風強或封閉就留在港南，別等到天黑才折返。從美山開回天公壇再抓 25–40 分鐘。 <a href="https://ssw.hccg.gov.tw/posts">濕地開放公告</a></p>
+      <aside class="daytrip" aria-labelledby="from-taipei">
+        <h3 id="from-taipei">從台北出發，想省下海岸與市區之間的轉車時間？</h3>
+        <p>如果想一天逛新竹都城隍廟、新竹漁港、新竹市立動物園和十七公里海岸，可考慮台北出發的付費一日遊。預訂前請核對出發日期、集合地點與當日停靠站。</p>
+        <p>行程不保證停靠天公壇公園。公園本身免費，想在溪畔慢走或配合潮汐賞蟹，建議依上方路線自助遊覽。</p>
+        <a class="trip-link" href={"https://affiliate.klook.com/redirect?aid=151273&aff_adid=1723333&k_site=https%3A%2F%2Fwww.klook.com%2Fen-US%2Factivity%2F87576-hsinchu-one-day-tour-from-taipei%2F"} data-astro-prefetch="false" rel="sponsored noopener noreferrer">在 Klook 查看台北出發的新竹一日遊</a>
+        <p class="disclosure">這是聯盟連結。透過此連結預訂，本站可能取得佣金。點選後會經 Klook 的追蹤網址前往商品頁。Klook 可能處理您的 IP 位址、瀏覽器資訊與推薦來源，並使用 Cookie 判斷訂單來自哪個推薦連結。詳見<a href="https://www.klook.com/zh-TW/policy/" data-astro-prefetch="false" rel="noopener noreferrer">Klook 隱私權政策</a>。</p>
+      </aside>
+      <a href="#routes">回到地圖與索引 ↑</a>
+    </section>
+    <section id="line-D" style="border-color:#69408a">
+      <h2>D　親子線｜麗池旁的半天</h2>
+      <p><strong>搭車與步行約 3–4.5 小時</strong>。適合帶孩子慢慢玩。把需要專心看的玻璃展排在前面，中段坐下補水，再決定動物園要逛多久。</p>
+      <h3><span style="background:#69408a">D1</span> <a href="/nearby/glass-museum/">玻璃工藝博物館</a></h3>
+      <p><strong>上午開館後留 30–45 分鐘</strong>。天公壇搭車到東大路一段預留 10–20 分鐘。先找一件孩子喜歡的玻璃作品。參觀依現場票務公告，體驗課另查報名。</p>
+      <h3><span style="background:#69408a">D2</span> <a href="/nearby/hsinchu-park/">新竹公園</a></h3>
+      <p><strong>上午稍晚留 25–40 分鐘</strong>。從館外循麗池指標步行 5–10 分鐘。找樹蔭休息、看水面倒影，公共園地免費免約，池邊牽好孩子。</p>
+      <h3><span style="background:#69408a">D3</span> <a href="/nearby/hsinchu-zoo/">新竹市立動物園</a></h3>
+      <p><strong>午前至午後留 60–90 分鐘</strong>。從麗池往食品路入口步行預留 5–15 分鐘。散客可現場購票，優惠帶證件。選兩三處動物展區，別敲玻璃。</p>
+      <p class="note">兩館分開售票，先核對休館與最後入場。想午睡就從食品路叫車，回天公壇預留 15–25 分鐘。 <a href="https://zoo-info.hccg.gov.tw/visit/price/">動物園票價與優惠</a> · <a href="https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376580000a_000011">玻璃館資訊</a></p>
+      <a href="#routes">回到地圖與索引 ↑</a>
+    </section>
+    <section id="line-E" style="border-color:#874f04">
+      <h2>E　鄉野線｜香山丘陵到木站房</h2>
+      <p><strong>包車或分段叫車約 3–4 小時</strong>。想看牧草坡與老聚落，從香山丘陵往西下到廟埕，再往南收在車站。先約回程車，坡地路段少走車道。</p>
+      <h3><span style="background:#874f04">E1</span> <a href="/nearby/green-grassland/">青青草原</a></h3>
+      <p><strong>清早留 45–70 分鐘</strong>。從天公壇搭車到草原路預留 20–35 分鐘。免費免約，循草坡邊緣的步道找涼亭，太曬就縮短折返。</p>
+      <h3><span style="background:#874f04">E2</span> <a href="/nearby/xiangshan-tianhou-temple/">香山天后宮</a></h3>
+      <p><strong>上午留 20–30 分鐘</strong>。搭車約 15–25 分鐘，到中華路五段 420 巷。從廟埕看三川殿，參拜免費免約，入內拍照先詢問。</p>
+      <h3><span style="background:#874f04">E3</span> <a href="/nearby/xiangshan-railway-station/">香山火車站</a></h3>
+      <p><strong>午前留 15–25 分鐘</strong>。往南搭車預留 5–15 分鐘。在站前看木構門廊，站外免費免約，進站乘車另購票。</p>
+      <p class="note">搭停靠香山的列車回新竹站，候車和乘車先留 30–50 分鐘，班次疏時按時刻表加長。 <a href="https://www.railway.gov.tw/">臺鐵時刻查詢</a> · <a href="https://tourism.hccg.gov.tw/guide/attractions?item=3592">青青草原步道</a></p>
+      <a href="#routes">回到地圖與索引 ↑</a>
+    </section>
+    <section>
+      <h2>出門前先做三件事</h2>
+      <p>夏天把草坡和林徑排在清早。秋冬海風強，先看<a href="https://www.cwa.gov.tw/">氣象署預報</a>。前一晚確認館舍與步道公告，當天再查一次，團體導覽與手作課請在排定行程前聯絡場館。</p>
+      <p>把路線、回程車次和接車位置存到手機離線查看。備好行動網路與符合台灣插座的充電器，市場小攤備新臺幣現金，刷卡先問店家，結帳看是否已收服務費。</p>
+      <p>海外旅客按國籍確認入境規定，分開備份護照、保險與行程。入廟衣著整齊，勿擋香客；在人多的廟口收好隨身物品。需要協助時，<a href="https://talent.nat.gov.tw/zh/life/emergency-preparedness-in-taiwan-a-practical-guide-for-foreign-residents">報警撥 110，消防救護撥 119</a>。</p>
+    </section>
+    <section>
+      <h2>新竹半日遊常見問題</h2>
+      <h3>只有九十分鐘怎麼走？</h3>
+      <p>走 A1 和 A2，公園停二十分鐘，沿中山路到城隍廟，預留回程時間。若還要趕火車，直接在廟口叫車。</p>
+      <h3>沒有車也能玩嗎？</h3>
+      <p>A 線全程步行。D 線搭車到玻璃館後，三站都在新竹公園一帶。海岸三站相隔較遠，不建議照步行行程安排。</p>
+      <h3>退潮就能走賞蟹步道嗎？</h3>
+      <p>還要看開放表和現場管制。<a href="https://ssw.hccg.gov.tw/viewpoint/4">美山探索區</a>若未開放，停在 C2 看運河就好。</p>
+      <h3>帶幼兒遇雨怎麼改？</h3>
+      <p>先確認玻璃館開館再去 D1。雨大就省下池邊和動物園的戶外路段，別把濕滑的林間泥徑當備案。</p>
+      <p><a href="/nearby/">查周邊景點</a>　<a href="/transport/">查交通與停車</a>　<a href="/plan/">製作行程清單</a></p>
+    </section>
+  </article>
+</BaseLayout>
+<style>
+  .atlas {max-width: 920px; padding-block: 2.5rem 5rem; font-size: 1.0625rem; line-height: 1.8; overflow-wrap: anywhere}
+  .atlas h1 {font-size: clamp(1.75rem,4vw,2.8rem); line-height: 1.3}
+  .atlas h2 {font-size: clamp(1.35rem,3vw,2rem); line-height: 1.4}
+  .atlas h3 {font-size: 1.18rem; margin-top: 1.5rem}
+  .atlas p {margin: .75rem 0 1.3rem}
+  .atlas a {text-decoration: underline; text-underline-offset: .2em}
+  .atlas a:focus-visible {outline: 3px solid #934625; outline-offset: 3px}
+  .spread {display:grid; gap: 1.5rem; align-items: center}
+  figure {margin:0 auto; max-width:300px; min-width:0; overflow:auto}
+  figure img {width:100%; min-width:250px; height:auto; border-radius:1rem}
+  figcaption {font-size:1rem; margin-top:.5rem}
+  .atlas nav {display:grid; gap:.7rem}
+  .atlas nav a {border-left:6px solid; background:#fffdf6; color:#203c36; padding:.7rem 1rem; text-decoration:none; line-height:1.55; font-size:1rem}
+  .atlas nav a:hover {text-decoration: underline}
+  .atlas section {border-top:4px solid #55776d; margin-top:2.2rem; padding-top:1.3rem}
+  .atlas section, .spread {scroll-margin-top:7rem}
+  .atlas span {display:inline-block; padding:.1em .55em; color:white; border-radius:1em}
+  .daytrip {margin:1.5rem 0; padding:clamp(.85rem,3vw,1.5rem); border:1px solid #a2c5cb; border-radius:1rem; background:#f4fbfc; color:#183d44}
+  .daytrip h3 {margin-top:0}
+  .atlas .trip-link {display:flex; align-items:center; justify-content:center; box-sizing:border-box; width:100%; min-height:64px; padding:.9rem 1rem; border-radius:.8rem; background:#075e64; color:#fff; font-size:1.125rem; line-height:1.45; text-align:center; font-weight:700; text-decoration:none}
+  .atlas .trip-link:hover, .atlas .trip-link:focus-visible {background:#044349; text-decoration:underline}
+  .atlas .disclosure {font-size:1rem; margin:.7rem 0 0}
+  .note {padding:1rem; background:#edf4ef; color:#203c36; border-radius:.8rem}
+  @media(min-width:760px) {.spread {grid-template-columns:300px 1fr}}
+</style>

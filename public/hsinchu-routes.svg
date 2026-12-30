@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="460" viewBox="0 0 300 460" role="img" aria-labelledby="mapTitle">
+<title id="mapTitle">新竹天公壇公園五線地圖，北上南下，西側臨海。編號對照下方行程。</title>
+<rect width="300" height="460" fill="#faefd9"/>
+<path d="M0 0H76Q73 46 41 67T22 170Q34 203 17 246T19 360L16 460H0Z" fill="#afe0e7"/>
+<path d="M300 229Q198 215 214 267T142 330Q99 374 158 460H300Z M65 315q48 -32 78 23l-37 60Z" fill="#d5e6be"/>
+<path d="M150 340Q185 326 192 360T146 395Q122 388 150 340" fill="#95cbd8"/>
+<g stroke="#fff" stroke-width="6" fill="none"><path d="M75 460Q98 214 173 165T300 136"/><path d="M40 78L300 114M70 217L292 195M80 410L255 89"/></g>
+<g font-family="sans-serif" font-weight="700" font-size="20" fill="#304139" text-anchor="middle">
+<path d="M261 34L270 8L279 34L270 29Z" fill="#304139"/><text x="270" y="58">北</text>
+<text x="159" y="49">南寮</text><text x="27" y="207" fill="#10546d">海</text><text x="161" y="77">舊城</text><text x="109" y="217">天公壇</text><text x="238" y="344">青草湖</text><text x="104" y="426">香山</text>
+<path d="M105 173 L138 106 L189 112" fill="none" stroke="#9d381d" stroke-width="4" stroke-dasharray="6 4"/>
+<circle cx="105" cy="173" r="19" fill="#9d381d" stroke="#fff" stroke-width="2"/><text x="105" y="180" fill="white">A1</text>
+<circle cx="138" cy="106" r="19" fill="#9d381d" stroke="#fff" stroke-width="2"/><text x="138" y="113" fill="white">A2</text>
+<circle cx="189" cy="112" r="19" fill="#9d381d" stroke="#fff" stroke-width="2"/><text x="189" y="119" fill="white">A3</text>
+<path d="M255 253 L196 302 L181 365" fill="none" stroke="#226337" stroke-width="4" stroke-dasharray="6 4"/>
+<circle cx="255" cy="253" r="19" fill="#226337" stroke="#fff" stroke-width="2"/><text x="255" y="260" fill="white">B1</text>
+<circle cx="196" cy="302" r="19" fill="#226337" stroke="#fff" stroke-width="2"/><text x="196" y="309" fill="white">B2</text>
+<circle cx="181" cy="365" r="19" fill="#226337" stroke="#fff" stroke-width="2"/><text x="181" y="372" fill="white">B3</text>
+<path d="M84 34 L41 131 L42 279" fill="none" stroke="#075e8b" stroke-width="4" stroke-dasharray="6 4"/>
+<circle cx="84" cy="34" r="19" fill="#075e8b" stroke="#fff" stroke-width="2"/><text x="84" y="41" fill="white">C1</text>
+<circle cx="41" cy="131" r="19" fill="#075e8b" stroke="#fff" stroke-width="2"/><text x="41" y="138" fill="white">C2</text>
+<circle cx="42" cy="279" r="19" fill="#075e8b" stroke="#fff" stroke-width="2"/><text x="42" y="286" fill="white">C3</text>
+<path d="M208 157 L259 164 L268 207" fill="none" stroke="#69408a" stroke-width="4" stroke-dasharray="6 4"/>
+<circle cx="208" cy="157" r="19" fill="#69408a" stroke="#fff" stroke-width="2"/><text x="208" y="164" fill="white">D1</text>
+<circle cx="259" cy="164" r="19" fill="#69408a" stroke="#fff" stroke-width="2"/><text x="259" y="171" fill="white">D2</text>
+<circle cx="268" cy="207" r="19" fill="#69408a" stroke="#fff" stroke-width="2"/><text x="268" y="214" fill="white">D3</text>
+<path d="M111 348 L46 372 L40 427" fill="none" stroke="#874f04" stroke-width="4" stroke-dasharray="6 4"/>
+<circle cx="111" cy="348" r="19" fill="#874f04" stroke="#fff" stroke-width="2"/><text x="111" y="355" fill="white">E1</text>
+<circle cx="46" cy="372" r="19" fill="#874f04" stroke="#fff" stroke-width="2"/><text x="46" y="379" fill="white">E2</text>
+<circle cx="40" cy="427" r="19" fill="#874f04" stroke="#fff" stroke-width="2"/><text x="40" y="434" fill="white">E3</text>
+</g></svg>

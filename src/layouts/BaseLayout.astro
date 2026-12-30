@@ -4,6 +4,7 @@ import { absoluteAsset, absoluteUrl, withTrailingSlash } from '@/lib/urls';
 import '../styles/global.css';
 
 interface Props {
+  tracking?: boolean;
   title?: string;
   description?: string;
   image?: string;
@@ -11,6 +12,7 @@ interface Props {
 }
 
 const {
+  tracking = true,
   title = `${siteInfo.fullName}｜${siteInfo.tagline}`,
   description = siteInfo.description,
   image = siteInfo.ogImage,
@@ -48,13 +50,13 @@ const ogImage = absoluteAsset(image, Astro.site);
     <meta name="twitter:description" content={description} />
     {ogImage && <meta name="twitter:image" content={ogImage} />}
     <slot name="jsonld" />
-    <script is:inline async src={`https://www.googletagmanager.com/gtag/js?id=${siteInfo.ga4}`}></script>
-    <script is:inline set:html={`
+    {tracking && <script is:inline async src={`https://www.googletagmanager.com/gtag/js?id=${siteInfo.ga4}`}></script>}
+    {tracking && <script is:inline set:html={`
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
       gtag('config', '${siteInfo.ga4}');
-    `} />
+    `} />}
   </head>
   <body>
     <a class="skip-link" href="#main">跳到主要內容</a>
